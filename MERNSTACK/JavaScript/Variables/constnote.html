@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <p>This is example for const variable.</p>
+    <p>Let us take x, y, z as unclared variables.</p>
+    <button id="buteg">click Here</button>
+    <p id="vareg"></p>
+    <script>
+       const x = 10;
+        const y = 20;
+        const z = x + y;
+       document.getElementById("buteg").onclick = function(){
+         document.getElementById("vareg").innerHTML = "The variables result is: " + z
+       }
+    </script>
+</body>
+</html>

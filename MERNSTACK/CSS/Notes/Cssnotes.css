@@ -1,0 +1,292 @@
+/* types of CSS */
+body{
+    /* background-color: aquamarine; */
+}
+h2{
+    color: brown;
+    margin-bottom: 10px;
+}
+a{
+    color: rgb(156, 32, 245);
+    width: 60%;
+}
+hr{
+    margin-bottom: 10px;
+}
+.hnote{
+    color: rgb(31, 71, 112);
+    background-color: rgb(188, 243, 100);
+    font-weight: bold;
+}
+.p1{
+    color: red;
+    font-style: italic;
+    background-color: yellow;
+}
+
+
+/* CSS Selectors */
+
+    /* 1. Element Selector */
+p{
+    font-family: cursive;
+    color: rgb(66, 55, 55);
+}
+li{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+    /* 2. ID Selector */
+#pId{color:rgb(236, 87, 169);}
+
+    /* 3. Class Selector */
+.block-code{
+margin: 30px;
+background-color: rgb(140, 206, 140);
+}
+.code1{
+    padding: 20px;
+}
+
+    /* 4. Nested Selector */
+#npId{color:red;}
+.npara{color:rgb(252, 104, 128)}
+/* p{color:rgb(36, 36, 58);} */
+
+    /* 5. Universal Selector */
+*{margin:2px;}
+
+    /* 6. descendant selector */
+#descendantsel p{
+color: blueviolet;
+}
+
+    /* 7. Direct child selector */
+#directsel > p{
+    color:green;
+}
+a:hover{
+    color: olive;
+}
+
+h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+    /* ****** */
+    /* Colors In CSS */
+       /* ****** */
+.pcolors{
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: justify;
+    color: indigo;
+}
+
+    /* Units in CSS */
+
+table{
+    margin: 15px;
+    border: 2px solid;
+    padding: 10px;
+    border-radius: 10px;
+}
+/* table.th{
+    text-align: justify;
+    margin-right: 10px;
+}
+table.td{
+    text-align: justify;
+    margin-right: 10px;
+} */
+
+.uarticle{
+    border: 2px dotted rgb(250, 48, 142);
+}
+
+    /* Box Model In CSS */
+    .divm{
+        background-color: rgb(247, 242, 242);
+        padding: 10px;
+    margin: 20px;
+    }
+.div1{
+    
+    text-align: center;
+    border: 4px solid rgb(243, 67, 155);
+    /* padding: 10px 30px 20px 40; */
+    
+}
+*{
+    box-sizing: border-box;
+}
+
+/* Texts and Fonts in CSS */
+.textcolor{
+  background-color: rgb(17, 17, 17);
+  color: #fcf9f9;
+
+}
+.texta1{
+    text-align: justify;
+    text-align-last: justify;
+    /* text-decoration: line-through; */
+}
+.texta2{
+    unicode-bidi: isolate;
+}
+.textd1{
+    /* vertical-align: baseline; */
+    text-decoration: line-through;
+}
+.textd2{
+    /* vertical-align: baseline; */
+    text-decoration: line-through;
+    text-decoration-style: wavy;
+    text-decoration-color: rgb(4, 196, 4);
+}
+.textd3{
+    /* vertical-align: baseline; */
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: rgb(255, 16, 28);
+}
+
+
+/* letter spacing */
+.tsls{
+    letter-spacing: 0.09rem;
+}
+.block-example{
+margin: 30px;
+background-color: rgb(243, 222, 34);
+font-family: "Edu NSW ACT Hand Pre", cursive;
+}
+.tsws{
+    word-spacing: 0.5rem;
+    line-height: 2.5rem;
+}
+.tswhs{
+    white-space: 10.6rem;
+}
+.ts{
+    color: transparent;
+    text-shadow: 2px 2px 2px #fa1313;
+}
+
+
+.image1{
+    width:15%;height:20%;display:inline;
+}
+ul{
+    list-style: decimal;
+}
+
+
+/* Positions in css */
+.container{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 600px;
+    height: 600px;
+    background-color: aqua;
+    /* position: relative; */
+}
+.posbox{
+color: #fcf9f9;
+width: 100px;
+height: 100px;
+}
+.static{
+    position: static;
+    background-color: brown;
+}
+.rela{
+    position: relative;
+    background-color: chartreuse;
+    left: 110px;
+    top: -120px;
+}
+.abs1{
+    /* position: absolute; */
+    background-color: coral;
+    left: 250px;
+    top: 0px;
+}
+.fix1{
+    background-color: darkolivegreen;
+    /* position: fixed; */
+    top: 0px;
+    left: 0px;
+    
+}
+
+
+.sti{
+    position: sticky;
+    background-color: rgb(206, 10, 224);
+top: 300px;
+left: 150px;
+}
+
+
+
+/* Overflow */
+.overflow{
+    text-align: justify;
+    width: 500px;
+    height: 200px;
+    background-color: rgb(231, 53, 83);
+    overflow: auto;
+}
+
+h3{
+    color: #4cb443;
+    font-size: larger;
+}
+h4{
+    color: #e449cf;
+    font-size: medium;
+}
+.container1{
+    text-align: justify;
+}
+.subcontainer{
+    overflow: auto;
+}
+.img1{
+float: right;
+}
+.img2{
+float: left;
+}
+.para1{
+clear: left;
+}
+
+
+/* flexbox in css */
+.flexul{
+    list-style-type: none;
+    border: 1px solid #e449cf;
+    background-color: rgb(60, 182, 238);
+    margin: 8px;
+    padding: 10px;
+    display: flex;
+}
+.flexli{
+border: 1px solid #7806e4;
+background-color: #fcf9f9;
+    margin: 8px;
+    padding: 8px;
+    font-size: 18px;
+}
+.flexul1{
+    list-style-type: none;
+    border: 1px solid #e449cf;
+    background-color: rgb(60, 182, 238);
+    margin: 8px;
+    padding: 10px;
+    display: flex;
+}
