@@ -1,0 +1,71 @@
+*{
+    margin: 10pxpx;
+}
+body{
+    background-color: #fcd9a4;
+}
+h2{
+    color: rgb(231, 97, 8);
+}
+h3{
+    color: rgb(8, 118, 161);
+}
+h4{
+    color: #940659;
+    font-weight: bold;
+    font-style: italic;
+}
+/* section{
+    height: 100%;
+} */
+main{
+    display: flex;
+    gap: 10px;
+}
+span{
+    color: #940659;
+    font-weight: bold;
+    font-size: 18px;
+}
+.jsleft{
+width: 25%;
+border: 2px solid red;
+height: 100%;
+/* position: fixed; */
+}
+.jsright{
+    width: 70%;
+}
+.syntaxexample{
+    background-color: #3d5513;
+    padding: 5px;
+}
+.jnote{
+    background-color: rgb(105, 192, 47);
+    padding: 10px;
+    border: 2px dotted rgb(230, 106, 126);
+    border-radius: 10px;
+    font-style: italic;
+    font-family: cursive;
+}
+.js-code{
+    background-color: #ba94df;
+    border-radius: 3px;
+    padding: 5px;
+}
+.comment{
+    color: grey;
+    background-color:   #ba94df;
+}
+.jsexample{
+    font-size: 19px;
+    background-color: rgb(94, 202, 202);
+}
+table{
+    width: 100%;
+    background-color: rgb(204, 243, 152);
+    text-align: center;
+}
+table td, th{
+    width: 10%
+}

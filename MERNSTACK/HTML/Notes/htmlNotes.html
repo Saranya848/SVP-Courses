@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <h1>Fundamentals of Web Applications</h1>
+        <p>index.html,style.css,script.js these are major structure of development</p>
+        <p>URL stands for Uniform Resourse Locator</p>
+        <p>for example: https://education.webdev.edu/Fullstack</p>
+        <p>https :Protocol<br>webdev:server/domain name<br>education:sub-domain<br>.edu:TLD(Top Level
+            Domain)<br>fullstack:page</p>
+        <p>Protol stands A set of rules/instructions examples:https(hyper text transfer protcol secure),http(hyper text
+            transfer protcol),ftp(file transfer protcol),smtp(simple mail transfer Protocol),tcp(transmission control
+            protocol),upd(userdatagram protocol),ip(internet protocol)</p>
+        <p>domain example google.com,sub domain example drive,photos,googlemeet...</p>
+        <p>we need to know how we convert http to https with the help of SSL(secure socket layer)Certification</p>
+        <p>TDL are .edu(education), .in(India), .com(Commercial), .uk(united kingdoms)</p>
+        <h2>What is HTML?</h2>
+        <h1>Introducation of HTML</h1>
+        <p>Html stands for hyper text markup Language. It creating web pages and web applications</p>
+        <p>Tags:"<>" opening tag, "</>" closing tag and "
+            < />" self closing tag
+        </p>
+        <p>"opening tag" + "content" + "closing tag" is called as Element</p>
+        <ol>
+            <li>Html stands for hyper text markup Language</li>
+            <li>Not a programming language</li>
+            <li>Markup language used for building web pages</li>
+            <li><b>Hyper Text</b>:HyperText simply means "Text within Text." </li>
+            <li><b>Markup language</b>: A markup language is a computer language that is used to apply layout
+                and formatting conventions to a text document. Markup language makes text more interactive
+                and dynamic. It can turn text into images, tables, links, etc.</li>
+            <li><b>Web Page</b>: A web page is a document which is commonly written in HTML and translated
+                by a web browser. A web page can be identified by entering an URL.</li>
+        </ol>
+        <h2>Tag syntax</h2>
+        <ol>
+            <li>Elements surrounded by angle brackets</li>
+            <li>Normally comes in pairs(start tag and end tag)</li>
+            <li>End tag is normally the ,but woth forward slash(/)</li>
+            <li>some tags close themselves</li>
+        </ol>
+        <!-- "Let's see a simple example of HTML."
+        "<!DOCTYPE> <html><br/>3. <head>
+                4. <title>Web page title</title>
+                5. </head>
+                6. <body>
+                7. <h1>Write Your First Heading</h1>
+                8. <p>Write Your First Paragraph.</p>
+                9. </body>
+                10. </html> -->
+            <!-- Description of HTML Example
+                <!DOCTYPE>: It defines the document type or it instruct the browser about the version of
+                HTML.
+                <html > :This tag informs the browser that it is an HTML document. Text between html tag
+                describes the web document. It is a container for all other elements of HTML except
+                <!DOCTYPE> -->
+                
+<!-- <head>: It should be the first element inside the <html> element, which contains the
+metadata(information about the document). It must be closed before the body tag opens.
+<title>: As its name suggested, it is used to add title of that HTML page which appears at the
+top of the browser window. It must be placed inside the head tag and should close
+immediately. (Optional)
+<body>: Text between body tag describes the body content of the page that is visible to the
+end user. This tag contains the main content of the HTML document.
+<h1> : Text between <h1> tag describes the first level heading of the webpage.
+<p>: Text between <p> tag describes the paragraph of the webpage. -->
+           
+        <h2>Html parts</h2>
+        <ol>
+            <li>head part<br/>
+                "Doctype": it defines the document type or it instruct the browser about the version of
+                HTML.<br/>
+                "html": It is a container for all other elements of HTML except Doctype<br/>
+                "title": it is used to add title of that HTML page which appears at the
+                top of the browser window<br/>
+                "meta name="Description"  content="It is used in search engine operation" and<br/> meta has property "og:title,og:url so on,here og stands for open graph tax. for further details <a href="https://ahrefs.com/blog/open-graph-meta-tags/" target="_blank">Click on it</a> " 
+            </li>
+            <li>body part</li>
+        </ol>
+        <p>For abbrivation click this link <a href="https://docs.emmet.io/cheat-sheet/" target="_blank">Emmet Documentation</a></p>
+        
+        
+        <!-- <h2>Level Elements</h2>
+    <h4>Block elements</h4>
+    <p>start on a new line and take up full available width</p>
+    <p>Examples: p, h1 to h6,div</p>
+    <h4>Inline elements</h4>
+    <p>Donot start on a new line and only take up neccessary width</p>
+    <p>Examples: a,span,ilatic,bold(b),button</p> -->
+        <p>"!--- cntrl + /--" this is comment of unwanted content</p>
+        <!--Headings-->
+        <h1>Heading 1 is larger</h1>
+        <h2>Heading 2 is smaller than 1</h2>
+        <h3>Heading 3 is smaller than 2</h3>
+        <h4>Heading 4 is smaller than 3</h4>
+        <h5>Heading 5 is smaller than 4</h5>
+        <h6>Heading 6 is smallest</h6>
+<!--Paragraphs-->
+<p>P tag which stands for Paragraph</p>
+<p id="demo">Attritube is addition set of data for that specific tag here example "id=development"</p>
+<p>Let's take a <b>simple example</b> to see how it work. It is a <i>notable point</i> that a browser itself add an <del>empty</del>
+    line before and after a <mark>paragraph.</mark></p>
+    <p>Here few tags refers as:<br/>
+    br: which break the line and starts in new line<br/>
+    b:it makes text in bold.<br/>
+    i:it makes text italic.<br/>
+    mark: It highlights the text with background yellow color.<br/>
+    del: It deletes/wraps specific text from content.<br/>
+</p>
+<p>For further details of tags refer this <a href="https://developer.mozilla.org/en-US/" target="_blank">Link</a></p>
+
+
+<h4>Anchor element</h4>
+    <a href="https://google.com" target="_blank">Hello</a>
+    <p>In Anchor tag <b>target</b> refers to as opens new tab without closing original tab page. Following is one of the example:</p>
+    <p>1. Create a link that sends us to asapfrontend.com(Must open on new tab)</p>
+    <a href="https://asapfrontend.com" target="_blank">asapfrontend.com</a>
+    <p>In Anchor tag refers to open/call other tab page.</p>
+    <p><a href="Home Page.html">Home Page</a></p>
+    <p>2.Create a link that opens up a new file called home page.html. Following is one of the example:</p>
+    <p><a href="ContactUs.html">Contact Page</a></p>
+    <h4>Span</h4>
+    <p><span>Hello</span></p>
+    <h2>Images in html</h2>
+        <p>HTML img tag is used to display image on the web page. HTML img tag is an empty tag
+            that contains attributes only, closing tags are not used in HTML image element.</p>
+        <h4>Attributes of HTML img tag</h4>
+         <p></p>The src and alt are important attributes of HTML img tag. All attributes of HTML image tag
+            are given below.
+            <ol>
+                <li><b>src</b>
+                    It is a necessary attribute that describes the source or path of the image. It instructs the
+                    browser where to look for the image on the server.
+                    The location of image may be on the same directory or another server.</li>
+                <li><b>alt</b>
+            The alt attribute defines an alternate text for the image, if it can't be displayed. The value of
+            the alt attribute describe the image in words. The alt attribute is considered good for SEO
+            prospective.</li>
+            <li><b>width</b>
+            It is an optional attribute which is used to specify the width to display the image. It is not
+            recommended now. You should apply CSS in place of width attribute.
+        </li>
+        <li><b>height</b>
+            It h3 the height of the image. The HTML height attribute also supports iframe, image and
+            object elements. It is not recommended now. You should apply CSS in place of height
+            attribute.</li></ol>
+<h4>Listing in HTML</h4>
+<ol>
+    <li>Ordered List: its starts with (ol) and 
+        <ol>
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+        <br/>
+        <ol reversed="true">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+        <br/>
+        <ol start="20">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+        <br/>
+        <ol start="1" type="A">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+        <br/>
+        <ol start="4" type="A">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+        <br/>
+        <ol start="4" type="A" reversed="true">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ol>
+    </li>
+    <li>Unordered List: its starts with (ul) and 
+        <ul>
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ul>
+        <br/>
+        <ul type="none">
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ul>
+        
+        <br/>
+        <ul>
+            <li>English</li>
+            <li>Maths</li>
+            <li>science</li>
+            <li>telugu</li>
+        </ul>
+    </li>
+    <li>Description List: its starts with (dl) and 
+        <dl>
+            <dt>English</dt>
+            <dd>verbs,articles etc</dd>
+            <dt>Maths</dt>
+            <dd>add,sub,divide etc</dd>
+            <dt>science</dt>
+            <dd>chemistry,physic education</dd>
+            </dl>
+        </dl>
+    </li>
+</ol>
+<h4>Tables in htmls</h4>
+<!-- <table> -->
+    
+<table border="">
+<!-- <table style="border: solid;">     -->
+    <caption>Its my table demonstration</caption>
+    <!--- tr: table row -->
+    <colgroup>
+        <!-- <col style="background-color: blueviolet;"/> -->
+         <!--Here "span" indicates how many columns to be colored-->
+         <col span="2" style="background-color: blueviolet;"/>
+         <col span="2" style="background-color: rgb(43, 226, 89);"/>
+    </colgroup>
+    <thead>
+        <tr>
+            <th>col-1</th>
+            <th>col-2</th>
+            <th>col-3</th>
+            <th>col-4</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <!-- td: table data -->
+            <td rowspan="2">A</td>
+            <td>B</td>
+            <td colspan="2">C</td>
+            <td>D</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>E</td>
+            <td>F</td>
+            <td>G</td>
+            <td>H</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td>asd</td>
+    <td>qdf</td>
+    <td>gfb</td>
+    <td>jghgf</td>
+        </tr>
+    </tfoot>
+</table>
+<h4>Links</h4>
+<h4>Forms in html</h4>
+<p>For futher use of tag <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input">refer this Link</a></p>
+<form action="Home Page.html">
+    
+    <!-- Here "action" indicates once we click on submit for this particular entire form.
+     It relocate to required page for example homepage-->
+     <label for="fn">Enter First Name: </label>
+     <!--here "value" refers default value-->
+     <input id="fn" type="text" value="RK" name="FirstName" minlength="5" maxlength="15" checked name="willsom"/>
+     <br><br>
+     <p>we have attribute for attribute in the label and id attribute inthe input the values remains same</p>
+     <label for="ln">Enter Last Name: </label>
+     <!--here disabled will not allowed to user inputs-->
+     <input id="ln" type="text" name="LastName" minlength="5" maxlength="15" disabled/>
+    <br><br>
+     <label for="age">Age: </label>
+     <input id="age" type="number" required/>
+     <br><br>
+     <label for="dob">Date of Birth: </label>
+     <input id="dob" type="date" required/>
+    <br><br>
+     <label for="email">Email: </label>
+     <input id="email" type="email" required/>
+    <br><br>
+     <label for="pwd">Password: </label>
+     <input id="pwd" type="password" required/>
+    <br><br>
+    <p>Enter your shirt size</p>
+    <input type="radio" name="shirtsize" id="ss"/>
+    <label for="ss">S small</label>
+    <input type="radio" name="shirtsize" id="xs"/>
+    <!-- here "checked" is used for default option value-->
+    <label for="xs">x small</label>
+    <input type="radio" name="shirtsize" id="s" checked/>
+    <label for="s">small</label>
+    <input type="radio" name="shirtsize" id="m"/>
+    <label for="m">medium</label>
+    <input type="radio" name="shirtsize" id="l"/>
+    <label for="l">large</label>
+    <input type="radio" name="shirtsize" id="xl"/>
+    <label for="xl">x-L</label>
+    <br><br>
+
+    <p>Please select required courses </p>
+    <input type="checkbox" name="courses" id="dbms"/>
+    <label for="dbms">DBMS</label>
+    <input type="checkbox" name="courses" id="ml"/>
+    <!-- here "checked" is used for default option value-->
+    <label for="ml">ML</label>
+    <input type="checkbox" name="courses" id="sql" checked/>
+    <label for="sql">sql</label>
+    <input type="checkbox" name="courses" id="py"/>
+    <label for="py">PYTHON</label>
+    <input type="checkbox" name="courses" id="j"/>
+    <label for="j">JAVA</label>
+    <br><br>
+     <label for="color">Please select color: </label>
+     <input id="color" type="color" required/>
+    <br><br>
+    <!--dropdown option by selector-->
+    <label for="paymentoption">Please select payment option:</label>
+    <select name="payment" id="paymentoption">
+        <option value="gpay">Gpay</option>
+        <option value="phonepe">Phonepe</option>
+        <option value="Paytm">Paytm</option>
+        <option value="UPI">UPI</option>
+    </select>
+    <br><br>
+    <label for="feedback">Please provide feedback here</label>
+    <!-- <input type="text" name="feedback" id="feedback"/> -->
+     <textarea name="cmt" id="feedback"></textarea>
+    <br><br>
+    <!--for-->
+    <h4>Semantic Elements</h4>
+    <p>A semantic element clearly describes its meaning to both the browser and the developer.
+
+Examples of non-semantic elements: "div and span" - Tells nothing about its content.
+
+Examples of semantic elements: "img, table, and article" - Clearly defines its content.</p>
+    <p>For knowing more about Semantic Click here <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics">Reference Link 1</a> and <a href="https://www.w3schools.com/html/html5_semantic_elements.asp">Reference Link 2</a></p>
+    <input type="reset"/>
+    <input type="submit" />
+    <br><br>
+</form>
+        <p></p>
+        <p></p>
+        <p></p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="shortcut icon" href="assets/cssimg/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="jscss.css" />
+    <title>JavaScript</title>
+</head>
+<body>
+   <p id="msg">Hello World</p>
+   <button id="change">Submit</button>
+   <script>
+    document.getElementById("change").onclick = function(){
+        document.getElementById("msg").innerHTML=("Welcome to Our World!")
+    }
+   </script>
+   <p id="msg1">Special alert msg</p>
+   <button id="change1">Submit</button>
+   <script>
+    document.getElementById("change1").onclick = function(){
+       alert("Hello world!");
+    }
+   </script>
+</body>
+</html>

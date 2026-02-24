@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="shortcut icon" href="assets/cssimg/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="jscss.css" />
+    <title>JavaScript</title>
+</head>
+
+<body>
+    <main>
+        <div class="jsleft">
+            <ul>
+                <li id="js-sec1">Inline javascript</li>
+                <li id="js-sec2">Internal javascript</li>
+                <li id="js-sec3">Accessing elements</li>
+                <li id="js-sec4">Onclick event</li>
+                <li id="js-sec5">Changing Website content</li>
+                <li id="js-sec6">Manupulating styles with javascript</li>
+                <li id="js-sec7">Disappearing circles</li>
+                <li id="js-sec8">Variables</li>
+                <li id="js-sec9">Array</li>
+                <li id="js-sec10">If statement</li>
+                <li id="js-sec11">Random number guessing game</li>
+                <li id="js-sec12">For loop</li>
+                <li id="js-sec13">While loop</li>
+                <li id="js-sec14">PROJECT-Reaction tester project</li>
+                <li id="js-sec15">External javascript</li>
+            </ul>
+        </div>
+        <div class="jsright">
+            <hr>
+            <section>
+                <h2>JavaScript Introduction</h2>
+                <h3>What is JavaScript?</h3>
+                <p>JavaScript is the programming language of the web. It can update and change both HTML and CSS. It can
+                    calculate,
+                    manipulate and validate data.</p>
+                <p>There are 3 types of JavaScript:</p>
+                <ul>
+                    <li>inline JS: Between the <b>body</b>> tag of html </li>
+                    <li>internal JS: Between the "<b>Head</b>>" tag of html </li>
+                    <li>external JS: In .js file</li>
+                </ul>
+
+                <h3>JavaScript Can Change Html Content</h3>
+                <p>One of the JS Html method is <b>getElementById()</b>.</p>
+                <p>The below is the example "finds" an html element(id=demo) and change the element content(innerHTML)
+                    to "Required statement"(eg: Hello World).</p>
+                <p><a href="examples.html" target="_blank">Click here for Example</a></p>
+                <p class="js-code">document.getElementById('eg1').innerHTML = "document.getElementById('eg1').innerHTML
+                    = hello world"</p>
+                <h3>JavaScript Can Hide Html Content</h3>
+                <p>The below is the example "hides" an html element(id=demo) and change the element content(innerHTML)
+                    to "None"(eg: nil).</p>
+                <p class="js-code"> document.getElementById('eg1').style.display = "none"</p>
+                <h3>JavaScript Can display Html Content</h3>
+                <p>The below is the example "displays" an html element(id=demo) and change the element content(from None
+                    to Display)(eg: nil).</p>
+                <p class="js-code"> document.getElementById('eg1').style.display = "block"</p>
+
+
+
+
+            </section>
+            <hr>
+            <section>
+                <h3>Inline JS</h3>
+                <p>When a script tag is used in the HTML file, it is called inlining. This means no external JS file is
+                    used instead JavaScript is put into an HTML file.</p>
+
+                <p>When JavaScript was written within the html element using attributes related to events of the element
+                    then it is called as inline JavaScript.</p>
+                <p>Lets us discuss with example</p>
+                <div class="syntaxexample">
+                    <h4><a href="Inline/inline.html" target="_blank">Example for Inline</a></h4>
+                    <p>sample syntax:input type="button" value="Click" onclick="alert('Button Clicked')"</p>
+
+                </div>
+                <p class="jnote">Using inline JavaScript is a bad practice and is not recommended</p>
+            </section>
+            <hr>
+            <section>
+                <h2>Internal JS</h2>
+                <p>Internal JavaScript code is code that's placed anywhere within the web page between the HTML tags .
+                    Many web developers choose to place their JavaScript code before the tag.</p>
+                <p>When JavaScript was written within the section using element then it is called as internal
+                    JavaScript.</p>
+                <div class="syntaxexample">
+                    <p>This is the <a href="InternalJs/internalJS.html" target="_blank">sample example</a></p>
+                </div>
+                <p>The statement in script tag <b>alert('Hello World!');</b></p>
+
+                <h2>External JS</h2>
+                <p>JavaScript code placed in a file separate from the HTML code is called external JavaScript. External
+                    JavaScript code is written and used in the same way as internal JavaScript. The file should have the
+                    ".js" extension. Writing java script in a separate file with extension .js is called as external
+                    JavaScript. </p>
+                <p>For further detailes of <a
+                        href="https://www.codeshikhi.com/2021/07/way-of-using-javascript-inline-internal-external-javascript.html"
+                        target="_blank">JavaScript style types</a></p>
+            </section>
+            <hr>
+            <section>
+                <h2>JavaScript Display Possibilities</h2>
+
+                <p>JavaScript can "display" data in different ways:</p>
+                <ul>
+                    <li>Writing into an HTML elemnt, using <span>innerHTML</span> or <span>innerText</span></li>
+                    <li>Writing into an Html output, using <span>document.write</span></li>
+                    <li>Writing into alert box, using <span>window.alert</span></li>
+                    <li>Writing into console, using <span>console.log</span></li>
+                </ul>
+                <p>To access html element, you can use <span>getElementById</span> Method. The use of <span>id</span>
+                    attribute to identify html elements.</p>
+                <h3>Using <span>innerHTML</span></h3>
+                <p>Then use the <span>innerHTML</span> property to change html content of the html element.</p>
+                <p><a href="">Click here</a> for <span>innerHTML</span> example</p>
+                <h3>Using <span>innerText</span></h3>
+                <p>Then use the <span>innerText</span> property to change html content of the html element.</p>
+                <p><a href="">Click here</a> for <span>innerText</span> example</p>
+                <div class="jnote">
+                    <p>Use innerHTML, when you want to change HTML element in content.</p>
+                    <p>Use innerText, when you only want to change the plain text.</p>
+                </div>
+                <h3>using <span>document.write()</span></h3>
+                <p class="jnote">Never call <span>document.write()</span> once the document finished loading. It
+                    overwirtes the whole document again.</p>
+                <p><a href="">Click here</a> for <span>document.write</span> example</p>
+                <h3>Using window.alert</h3>
+                <p><a href="">Click here</a> for <span>window.alert</span> example</p>
+                <h3>Using write.print()</h3>
+                <p>this is the text for window.print().</p>
+                <p class="js-code">button onclick="window.print()">Print</p>
+                <p></p>
+            </section>
+            <hr>
+            <section>
+                <h2>Accessing elements</h2>
+
+                <p>Accessing elements in JavaScript primarily refers to interacting with elements within the Document
+                    Object Model (DOM) of an HTML page. Several methods are available to achieve this:</p>
+                <h3>1. Accessing by ID:</h3>
+                <p>The document.getElementById() method is the most common way to access a single, unique element. It
+                    takes the id attribute of the HTML element as an argument.</p>
+                <p>JavaScript</p>
+                <p class="js-code">const myElement = document.getElementById('myUniqueId');</p>
+                <h3>2. Accessing by Class Name:</h3>
+                <p>The document.getElementsByClassName() method returns an HTMLCollection of all elements that have a
+                    specific class name.</p>
+                <p>JavaScript</p>
+                <p class="js-code">const elementsByClass = document.getElementsByClassName('myClass');<br>
+                    <span class="comment">// You can then iterate through the collection or access individual elements
+                        by index:</span><br>
+                    // elementsByClass[0]
+                </p>
+                <h3>3. Accessing by Tag Name:</h3>
+                <p>The document.getElementsByTagName() method returns an HTMLCollection of all elements with a specific
+                    HTML tag name.</p>
+                <p>JavaScript</p>
+                <p class="js-code">const paragraphs = document.getElementsByTagName('p');<br>// paragraphs[0]</p>
+                <h3>4. Accessing using CSS Selectors (Query Selectors):</h3>
+                <p>document.querySelector() returns the first element that matches a specified CSS selector.</p>
+                <p>document.querySelectorAll() returns a NodeList of all elements that match a specified CSS selector.
+                </p>
+                <p>JavaScript</p>
+                <p class="js-code">const firstDiv = document.querySelector('div'); // Selects the first "div"-tag</p>
+                <p class="js-code">const allLinks = document.querySelectorAll('a.external'); // Selects all "a"-tags
+                    with class "external"</p>
+                <h3>5. Accessing by Name Attribute (for form elements):</h3>
+                <p>The document.getElementsByName() method returns a NodeList of all elements with a specific name
+                    attribute, commonly used for form inputs.</p>
+                <p>JavaScript</p>
+                <p class="js-code">const radioButtons = document.getElementsByName('gender');</p>
+                <h3>Accessing Array Elements:</h3>
+                <p>To access elements within a JavaScript array, use square bracket notation with the element's index
+                    (zero-based).</p>
+                <p>JavaScript</p>
+                <p class="js-code">const myArray = ['apple', 'banana', 'cherry'];</p>
+                <p class="js-code">const firstFruit = myArray[0]; // "apple"</p>
+                <h3>Accessing Object Properties:</h3>
+                <p class="js-code">To access properties of a JavaScript object, use dot notation or square bracket
+                    notation with the property name as a string.</p>
+                <p>JavaScript</p>
+                <p class="js-code">const myObject = { name: 'John', age: 30 };</br>const userName = myObject.name; //
+                    "John"</br>const userAge = myObject['age']; // 30</p>
+                <p><a href="AccessingElement/aejs.html" target="_blank">Click Here</a> for accessing element example</p>
+            </section>
+            <hr>
+            <section>
+                <h2>Onclick event</h2>
+                <p>The onclick event in JavaScript is a DOM event that triggers when a user performs a mouse click on an
+                    HTML element. It is a fundamental mechanism for handling user interaction and executing JavaScript
+                    code in response to clicks.</p>
+                <p>There are two primary ways to implement onclick functionality: As an HTML Attribute.</p>
+                <p>The onclick attribute can be directly added to an HTML element, with its value being the JavaScript
+                    code or function call to execute when the element is clicked.</p>
+                <p>Code</p>
+                <p class="js-code">button onclick="alert('Button clicked!');">Click Me</p>
+                <button onclick="alert('Button clicked!');">Click Me</button>
+
+                <p>Using addEventListener() in JavaScript.</p>
+                <p>This method provides a more robust and flexible approach to event handling. It allows for separating
+                    JavaScript logic from HTML structure and attaching multiple event handlers to the same element.</p>
+                <p>JavaScript</p>
+
+                <p class="js-code"> const myButton = document.getElementById('myButton');
+                    <br> myButton.addEventListener('click', function() {
+                    <br> console.log('Button clicked using addEventListener!');
+                    <br> });
+                </p>
+
+                <p>In this example, 'click' is the event type, and the second argument is the function to be executed
+                    when the event occurs.</p>
+                <p><b>Key Points:</b></p>
+                <p> onclick vs. click event: While onclick is an HTML attribute, the underlying DOM event is the click
+                    event. addEventListener()
+                    works with the click event.</p>
+                <p> Event Propagation: Understanding event bubbling and capturing is important when dealing with nested
+                    elements and event
+                    handling.</p>
+                <p> Flexibility: addEventListener() is generally preferred for its flexibility in managing events and
+                    avoiding inline
+                    JavaScript in HTML.</p>
+                <p> For example of <a href="OnClickEvent/OnclickNotes.html">OnClick event</a></p>
+                <p class="js-code">p id="msg">Hello World<br>button id="change">Submit/button><br>
+                    script:<br>
+                    document.getElementById("change").onclick = function(){<br>
+                    document.getElementById("msg").innerHTML=("Welcome to Our World!")<br>
+                    }
+                </p>
+                <p>For alert Message:</p>
+                <p class="js-code"> document.getElementById("change1").onclick = function(){<br>alert("Hello world!");}
+                </p>
+            </section>
+            <hr>
+            <section>
+                <h2>Changing Website content</h2>
+                <p>Here we adding to text.</p>
+                <p class="js-code">
+                    p id="para">JavaScript is /p>
+                    button id="click">Submit /button>
+                    script:
+                    document.getElementById("click").onclick = function(){
+                    document.getElementById("para").innerHTML = document.getElementById("para").innerHTML + "Scripting
+                    Language."
+                    }</p>
+
+                <p>Here we adding to text before content.</p>
+                <p class="js-code">
+                    p id="para1">manipulate and validate data./p>
+                    button id="click1">Submit/button>
+                    script:
+                    document.getElementById("click1").onclick = function(){
+                    document.getElementById("para1").innerHTML = "It can calculate, " +
+                    document.getElementById("para1").innerHTML
+                    }</p>
+                <p class="js-code">document.getElementById("click1a").onclick = function(){
+                    document.getElementById("para1a").innerHTML = "Call a function when a button is clicked"}</p>
+                <p><a href="Changing Website content/cwc.html">For example click here.</a></p>
+            </section>
+            <hr>
+            <section>
+                <h2>JavaScript Comments</h2>
+                <p>JavaScript comments can be used to explain JavaScript code, and to make it more readable.</p>
+
+                <p>JavaScript comments can also be used to prevent execution, when testing alternative code.</p>
+                <h3>Single Line Comments</h3>
+                <p>Single line comments start with <span>//</span>.</p>
+                <p>Any text between <span>//</span> and the end of the line will be ignored by JavaScript </p>
+                <p class="jnote">// Change heading</p>
+
+                <h3>Multi-line Comments</h3>
+
+                <p>Multi-line comments start with <span>/*</span> and end with <span>*/</span>.</p>
+
+                <p>Any text between <span>/*</span> and <span>*/</span> will be ignored by JavaScript. This uses a
+                    multi-line comment (a comment block)</p>
+                <p class="jnote">/*
+                    The code below will change
+                    the heading with id = "myH"
+                    and the paragraph with id = "myP"
+                    in my web page:
+                    */</p>
+            </section>
+            <hr>
+            <section>
+                <h2>Variables</h2>
+                <p><span>Variables</span> are containers to store data.</p>
+                <p>There are 4 variables:</p>
+                <ol>
+                    <li>Automatically</li>
+                    <li>var</li>
+                    <li>let</li>
+                    <li>const</li>
+                </ol>
+                <h3>Automatically</h3>
+                <p>They are automatically declared when first used:</p>
+                <p class="js-code">x=10;y=20;z=x+y;<br>To see result <a href="Variables/automatically.html">Click
+                        here</a></p>
+                <p class="jnote">It is considered good programming practice to always declare variables before use.</p>
+                <h3>Using <span>var</span></h3>
+                <p class="js-code">var x=10;var y=20; var z=x+y;<br>To see result <a href="Variables/varnote.html">Click
+                        here</a></p>
+                <p class="jnote">The var keyword was used in all JavaScript code from 1995 to 2015.<br>The let and const
+                    keywords were added to JavaScript in 2015.<br>The var keyword should only be used in code written
+                    for older browsers.</p>
+                <h3>Using <span>let</span></h3>
+                <p class="js-code">let x=10; let y=20; let z=x+y;<br>To see result <a
+                        href="Variables/letnote.html">Click here</a></p>
+                <h3>Using <span>const</span></h3>
+                <p class="js-code">const x=10; const y=20; const z=x+y;<br>To see result <a
+                        href="Variables/constnote.html">Click here</a></p>
+                <div class="jnote">
+
+                    <p><span>When to Use var, let, or const?</span>
+                    <p>
+                    <ol>
+                        <li>Always declare variables</li>
+
+                        <li>Always use const if the value should not be changed</li>
+
+                        <li>Always use const if the type should not be changed (Arrays and Objects)</li>
+
+                        <li>Only use let if you can't use const</li>
+
+                        <li>Only use var if you MUST support old browsers.</li>
+                    </ol>
+                </div>
+                <h3>Identifiers</h3>
+                <p>All the JavaScript variables must be identified with unique names. These unique names are called
+                    Identifiers.</p>
+                <ul>
+                    <li>Names can be start with letters, digits, underscore, dollar signs.</li>
+                    <li>Names are case sensitive.(y and Y are different variables)</li>
+                    <li>Names can contain letters, digits, underscores, and dollar signs.</li>
+                    <li>Reserved words (like JavaScript keywords) cannot be used as names.</li>
+                </ul>
+                <h3>JavaScript let</h3>
+                <p>Variables declared with <span>let</span> must have <b>Block Scope.</b></p>
+                <p>Variables declared with <span>let</span> must be <b>declared</b> before use.</p>
+                <p>Variables declared with <span>let</span> cannot be <b>Redeclared in same Scope.</b></p>
+                <h4>Block Scope</h4>
+                <ul>
+                    <li>Before ES6, JaqvaScript doesn't have <b>Block Scope</b>.</li>
+                    <li>Java script had <b>Global Scope</b> and <b>Function Scope</b>.</li>
+                    <li>ES6 introduced two new JavaScript keywords: <span>let</span> and <span>const</span> then those
+                        are in <b>Block Scope</b>.</li>
+                </ul>
+                <p>Variables declared in block can't asscess outside the block.</p>
+                <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>{
+                        let x = 2;
+                        }
+                        // x can NOT be used here </p>
+                </div>
+                <h4>Global Scope</h4>
+                <p>Variable declared with <span>var</span> always <b>Global Scope</b>. Variable declared with
+                    <span>var</span> inside the {} block can accessed from outside.</p>
+                <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>
+                        var x = 12;
+                        {
+                        var x = 2;
+                        }
+                        // x can be used here </p>
+                        <p>O/p will be: 12</p>
+                        </div>
+                        <h3>Cannot be Redeclared</h3>
+                        <p>Variables declared with <span>let</span> can't be redeclared.</p>
+                        <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>
+                        let x = "John";<br>
+                    let x = 34; </p>
+                    </div>
+                    <p>Variables declared with <span>var</span> can redeclared.</p>
+                        <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>
+                        var x = "John";<br>
+                    var x = 34; </p>
+                    </div>
+                    <p>Redeclaring a variable using the var keyword can impose problems.</p>
+
+<p>Redeclaring a variable inside a block will also redeclare the variable outside the block:</p>
+    <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>var x = 10;</p>
+<p>// Here x is 10</p>
+
+<p>{</p>
+<p>var x = 2;</p>
+<p>// Here x is 2</p>
+<p>}</p>
+
+<p>// Here x is 2 </p>
+</div>
+<p>Redeclaring a variable using the let keyword can solve this problem.</p>
+
+<p>Redeclaring a variable inside a block will not redeclare the variable outside the block:</p>
+    <div class="jsexample">
+                    <h4>Example</h4>
+                    <p>let x = 10;</p>
+<p>// Here x is 10</p>
+
+<p>{</p>
+<p>let x = 2;</p>
+<p>// Here x is 2</p>
+<p>}</p>
+
+<p>// Here x is 10</p></div>
+<h3>Difference Between var, let and const</h3>
+<table>
+    <tr><th></th>
+        <th>Scope</th>
+<th>Redeclare</th>
+<th>Reassign</th>
+<th>Hoisted</th>
+<th>Binds this</th></tr>
+<tr><td>var</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td></tr>
+<tr><td>let</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td></tr>
+<tr><td>const</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td></tr>
+</table>
+            </section>
+            <hr>
+            <section>
+                <h2>Array</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>If statement</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>Random number guessing game</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>For loop</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>While loop</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>PROJECT-Reaction tester project</h2>
+            </section>
+            <hr>
+            <section>
+                <h2>External javascript</h2>
+            </section>
+            <hr>
+
+
+
+
+
+
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,2321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Cssnotes.css" />
+    <link rel="stylesheet" href="advitems.css" />
+    <link rel="shortcut icon" href="assets/cssimg/favicon.ico" type="image/x-icon" />
+    <style>
+        body {
+            background-color: rgb(250, 218, 170);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="content">
+        <div class="content-list">
+            <ul>
+                <li>Intro to CSS</li>
+                <li>CSS Selectors</li>
+                <li>Colors in CSS</li>
+                <li>Units in CSS</li>
+                <li>Box Model in CSS</li>
+                <li>Texts and Fonts in CSS</li>
+                <li>Display in CSS</li>
+                <li>Positions in CSS</li>
+                <li>Overflow, Float and Clear in CSS</li>
+                <li>FlexBox in CSS</li>
+                <li>Grid in CSS</li>
+                <li>Grid Portfolio in CSS</li>
+                <li>Media Queries in CSS</li>
+                <li>CSS Variables</li>
+                <li>Transform in CSS</li>
+                <li>Tranistion in CSS</li>
+                <li>Keyframe Animations</li>
+            </ul>
+        </div>
+        <div>
+            <header>
+                <h1>CSS: Cascading Style Sheets</h1>
+                <p><b>CSS</b> is a stylesheet language used to describe the presentation of a document written in HTML
+                    or XML.
+                    CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+            </header>
+            <main>
+                <section>
+                    <p>CSS is among the core languages of the open web and is standardized across Web browsers according
+                        to W3C
+                        specifications. Previously, the development of various parts of CSS specification was done
+                        synchronously, which allowed the versioning of the latest recommendations. You might have heard
+                        about
+                        CSS1, CSS2.1, or even CSS3. There will never be a CSS3 or a CSS4; rather, everything is now just
+                        "CSS"
+                        with individual CSS modules having version numbers.</p>
+                    <h3>CSS styling basics</h3>
+                    <p>Our Learn web development section's CSS basics module teaches CSS fundamentals from the ground
+                        up.</p>
+                    <h3>CSS text styling</h3>
+                    <p>Here we look at fundamentals including setting font, boldness, italics, line and letter spacing,
+                        drop
+                        shadows, and other text features. We round off the module by looking at applying custom fonts to
+                        your
+                        page, and styling lists and links.</p>
+                    <h3>CSS layout</h3>
+                    <p>Now it's time to look at how to correctly lay out your boxes in relation to one another, and the
+                        browser
+                        viewport. This module looks at floats, positioning, other modern layout tools, and building
+                        responsive
+                        designs that will adapt to different devices, screen sizes, and resolutions.</p>
+                    <h3>Reference</h3>
+                    <p>The CSS reference is an exhaustive reference for seasoned Web developers, describing every
+                        property and
+                        concept of CSS, including:</p>
+                    <ul>
+                        <li>The syntax and forms of the language</li>
+                        <li>Specificity, inheritance, and the cascade</li>
+                        <li>CSS selectors, including pseudo-elements, nesting, scoping and shadow parts</li>
+                        <li>CSS at-rules, including media and container queries</li>
+                        <li>CSS values and units module, including numeric data types, textual data types and functional
+                            notations</li>
+                        <li>Box model and margin collapse</li>
+                        <li>The containing block</li>
+                        <li>Stacking and block-formatting contexts</li>
+                        <li>Initial, computed, used, and actual values</li>
+                        <li>CSS shorthand properties</li>
+                        <li>CSS flexible box, multi-column and grid layout</li>
+                        <li>Animation, transitions, and transforms</li>
+                    </ul>
+                    <h3>Cookbook</h3>
+                    <p>The CSS layout cookbook aims to bring together recipes for common layout patterns, things you
+                        might need
+                        to implement in your sites. In addition to providing code you can use as a starting point in
+                        your
+                        projects, these recipes highlight the different ways layout specifications can be used and the
+                        choices
+                        you can make as a developer.</p>
+                    <h3>Tools for CSS development</h3>
+                    <p>You can use the W3C CSS Validation Service to check if your CSS is valid. This is an invaluable
+                        debugging
+                        tool.</p>
+                    <p>Firefox Developer Tools lets you view and edit a page's live CSS via the Inspector and Style
+                        Editor
+                        tools.</p>
+                    <p>The Web Developer extension for Firefox lets you track and edit live CSS on watched sites.</p>
+                    <p>Meta bugs</p>
+                    <p>Firefox: Firefox bug 1323667</p>
+                    <p>See also</p>
+                    <p>Web languages to which CSS is often applied: HTML, SVG, MathML, XHTML, and XML.</p>
+                    <p>Stack Overflow questions about CSS</p>
+                </section>
+                <section>
+                    <h2>Types of CSS</h2>
+                    <ol>
+                        <li><b><i style="color: blueviolet;">Inline Css</i></b>
+                            <p>Css will be within the tag only styling at attributes and values given. Example For
+                                inline css
+                                here the following</p>
+                            <p><b>In tag example few like h1-h6, body, paragrahy, .... "<b>style="color:
+                                        blueviolet;"</b> will
+                                    be allocated.</b></p>
+                        </li>
+                        <li><b><i>Internal CSS</i></b>
+                            CSS wil be the in same html of head part with tag "<b>style</b>" and<br>Here ot is open tag
+                            and ct
+                            is close tag
+                            <p>For exampe:<br>(head OT)<br>(style OT)<br>(body ot)background-color:"Yellow";(body
+                                ct)(style
+                                CT)(Head CT)</p>
+                        </li>
+                        <li><b><i>External CSS</i></b>
+                            <p>In this we create separate file with <b>.css</b>.</p>
+                            <p>Toc call external css file in html page we use <b>Link</b> tag in head part<br>For
+                                example the
+                                Link tag is in <b>(link rel="stylesheet" href="Cssnotes.css")</b></p>
+                            <p>here "<b>rel stands for relation</b>" and "<b>href</b> stands for <b>hyper
+                                    reference</b>".</p>
+                        </li>
+                    </ol>
+                    <p class="p1">We have (input) and (button) tag where we can change values in button but not in input
+                        tag,
+                        for example input-->type"submit" where as in button we can give as "Submit",subMit.....</p>
+                    <p>For "Logo" website go to <a href="https://favicon.io/" target="_blank">Favicon.io</a></p>
+                    <p>If for example font color we given inline(color:red) and in external file we given as
+                        (color:pink), then
+                        it takes <b><i>"color:red"</i></b> where as inline has highest priority then external css file.
+                    </p>
+                    <p>If for example background color we given:<br>
+                        <span class="hnote">internal(background-color: blanchedalmond) and external file
+                            (background-color:
+                            aquamarine;), then it takes</span><br>
+                    <ul>
+                        <li>if Link tag first and followed by style tag means:<br>external file will excute as link tag
+                            will be
+                            first later internal tags will applied, internal css has highest priority then external css
+                            file.
+                        </li>
+                        <li>if style tag first and followed by Link tag means:<br>internal tags will excute first later
+                            external
+                            file will excute as link tagwill applied, external css file has highest priority then
+                            internal css.
+                        </li>
+                    </ul>
+                    </p>
+                    <p class="p1">This says where internal and external depends on ordering places.</p>
+                </section>
+                <hr>
+                <section>
+                    <h2>CSS Selectors</h2>
+                    <p class="para">There are 6 selectors:</p>
+                    <ul>
+                        <li>Element Selectors</li>
+                        <li>ID Selectors</li>
+                        <li>Class Selectors</li>
+                        <li>Universal Selectors</li>
+                        <li>Nested Selector</li>
+                        <li>Direct child Selectors</li>
+                        <li>Descendant Selectors</li>
+                    </ul>
+                    <article id="elementsel">
+                        <h3>Element Selectors</h3>
+                        <p class="para">This selector identify element with the element tag.</p>
+                        <p class="para">In css, for tag p we use as element selector.</p>
+                        <p class="block-code">selectorType{<br>propertyKey:propertyValue;<br>}</p>
+                        <p class="block-code">p{<br><br>}</p>
+                    </article>
+                    <article id="idsel">
+                        <h3>ID Selectors</h3>
+                        <p id="pId">Hello World</p>
+                        <p id="pId1">Hello World</p>
+                        <p class="para">For this selector we indicate with <b>#</b></p>
+                        <p class="block-code">p id="pId"<br>#pId{color:pink;}</p>
+                        <p>If we have same propertyValue for different ids then it can be duplicate, for that we can use
+                            like
+                            below:</p>
+                        <p class="block-code code1">#pId{}<br>#pId1{}<br>Here we take same propertyValue to different
+                            ids.<br>#pId,#pId1{color:"brown;"}</p>
+                        <p>We can have any number of ids with same propertyvalues.</p>
+                        <p>Id has hightest priority.</p>
+                    </article>
+                    <article id="classsel">
+                        <h3>Class Selectors</h3>
+                        <p class="para">For this selector we indicate with <b>.</b></p>
+                        <p class="block-code code1">here, class="block-code"<br> In css:<br>.block-code{margin:
+                            30px;}<br><br>for multiple classes class="block-code code1"<br> In
+                            css:<br>.block-code{margin: 30px;
+                            background-color: rgb(140, 206, 140);}<br>code1{padding: 20px;}</p>
+                        <p>We can use multiple classes</p>
+                    </article>
+                    <article id="nestedsel">
+                        <h3>Nested Selector</h3>
+                        <h4>Specificity Order</h4>
+                        <p class="npara">Welcome to SVP Learning Website</p>
+                        <p id="npId" class="para">Welcome to SVP Learning Website</p>
+                        <p>Welcome to SVP Learning Website</p>
+                        <p class="block-code">#npId{color:red;}<br>.npara{color:pink}<br>p{color:blue;}</p>
+                        <p class="hnote">Specificity Order will be ID >> Class >> Element.</p>
+                    </article>
+                    <article id="unisel">
+                        <h3>Universal Selectors</h3>
+                        <p class="para">For universal we have identity as <b>*</b></p>
+                        <p class="block-code">*{margin:10px;}</p>
+                    </article>
+                    <article id="descendantsel">
+                        <h3>Descendant Selectors</h3>
+                        <p class="para"></p>
+                        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, aliquid?
+                            Impedit
+                            sequi beatae consectetur iusto ducimus voluptate quas odit labore pariatur, molestias
+                            eligendi
+                            voluptas, recusandae atque, ab dolorum dolor non?</p>
+
+                        <section>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                        </section>
+                        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, aliquid?
+                            Impedit
+                            sequi beatae consectetur iusto ducimus voluptate quas odit labore pariatur, molestias
+                            eligendi
+                            voluptas, recusandae atque, ab dolorum dolor non?</p>
+                        <div class="block-code">
+                            <p>Here parent selector follows by child selector.</p>
+                            <p>#parentselector chilselector{}</p>
+                            <p>#descendantsel p{
+                                color: blueviolet;
+                                }</p>
+                        </div>
+
+                    </article>
+                    <article id="directsel">
+
+                        <h3>Direct Child Selectors</h3>
+                        <p class="para">Here css is applied only to parent selector but not child.</p>
+                        <p class="para"></p>
+                        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, aliquid?
+                            Impedit
+                            sequi beatae consectetur iusto ducimus voluptate quas odit labore pariatur, molestias
+                            eligendi
+                            voluptas, recusandae atque, ab dolorum dolor non?</p>
+
+                        <section>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+                        </section>
+                        <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, aliquid?
+                            Impedit
+                            sequi beatae consectetur iusto ducimus voluptate quas odit labore pariatur, molestias
+                            eligendi
+                            voluptas, recusandae atque, ab dolorum dolor non?</p>
+                        <div class="block-code">
+                            <p>Here parent selector follows by child selector.</p>
+                            <p>#parentselector chilselector{}</p>
+                            <p>#descendantsel p{
+                                color: blueviolet;
+                                }</p>
+                        </div>
+
+                    </article>
+                    <p>we can hightlight the text with pionter.</p>
+                    <p class="block-code">p:hover{color: olive;}</p>
+                </section>
+                <hr>
+                <section>
+                    <h2>Colors in CSS</h2>
+                    <article>
+                        <p class="pcolor">The <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/color"
+                                target="_blank">color CSS</a> property sets the foreground color value of an element's
+                            text and
+                            text decorations, and sets the currentcolor value. currentcolor may be used as an indirect
+                            value on
+                            other properties and is the default for other color properties, such as border-color.</p>
+                        <p class="pcolor">For an overview of using color in HTML, see <a
+                                href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_colors/Applying_color"
+                                target="_blank">Applying color to HTML elements using CSS</a>.</p>
+                        <h3>Color Formats in CSS</h3>
+                        <p class="pcolor">CSS has a whole slew of different color formats: hex codes, rgb(), hsl(),
+                            lch(), the
+                            list goes on!</p>
+                        <p><b>Named color</b>: The <a
+                                href="https://developer.mozilla.org/en-US/docs/Web/CSS/named-color"
+                                target="_blank"><b>named-color</b></a> CSS data type is the name of a color, such as
+                            red, blue,
+                            black, or lightseagreen. Syntactically, a <b>named-color</b> is an <b>ident</b>.</p>
+                        <p class="pcolor"><b>RGB</b>: we can go through rgb --> red-green-blue</p>
+                        <p class="pcolor"><B>RGBA</B>:,other formate is rgba --> "a" refers to <b>alpha</b> which is
+                            transparency or opacity of a color. Where its value will be <b>(0-1)</b>.</p>
+                        <p class="pcolor"><b>Hex codes</b>: This is probably the most commonly-used color format on the
+                            web. It
+                            looks like this: Here's how it works: a 6-digit hex code contains three 2-digit values, one
+                            for each
+                            channel (red / green / blue). Instead of using a 10-digit decimal system, it uses a 16-digit
+                            hexadecimal system.</p>
+                        <p class="block-code"> body {
+                            color: #FF0000;
+                            }</p>
+                        <p class="pcolor"><B>HSL</B>: This isn't the only way to think about color, though! Let's look
+                            at a
+                            totally different color format: HSL.</p>
+                        <p class="pcolor">This color format takes 3 different values:</p>
+                        <ul>
+                            <li><b>Hue</b>: This is the pigment we want to use. Valid values range from 0 to 360, and we
+                                specify
+                                it in degrees because the scale is circular (0deg and 360deg represent the same red
+                                hue).</li>
+                            <li><b>Saturation</b>: How much pigment is in the color? Valid values range from 0% to 100%.
+                                At 0%,
+                                there is no pigment in the color, and it's totally grayscale. At 100%, the color is as
+                                vibrant
+                                as possible.</li>
+                            <li><b>Lightness</b>: how light/dark is the color? Valid values range from 0% to 100%. At
+                                0%, the
+                                color is pitch black. At 100%, the color is pure white.</li>
+                        </ul>
+
+                        <p class="pcolor">For more details of <a href="https://www.joshwcomeau.com/css/color-formats/"
+                                target="_blank"><b>Color Format</b></a>.</p>
+                        <p class="pcolor">For more details on <a
+                                href="https://developer.mozilla.org/en-US/docs/Web/CSS/color" target="_blank">colors in
+                                css</a> and testing for colors matched or not go to this website <a
+                                href="https://webaim.org/resources/contrastchecker/" target="_blank">WebAIM: Color
+                                Contrast
+                                Checker</a> and another <a href="https://coolors.co/contrast-checker/112a46-acc8e5"
+                                target="_blank">Color Contrast Checker</a>.</p>
+                        <p class="pcolor">We have color Palettes</p>
+                    </article>
+                </section>
+                <hr>
+                <section>
+                    <h2>Units in Css</h2>
+                    <p class="para">CSS has several different units for expressing a length.</p>
+                    <p class="para">Many CSS properties take "length" values, such as width, margin, padding, font-size,
+                        etc.
+                    </p>
+                    <p class="para">Length is a number followed by a length unit, such as 10px, 2em, etc.</p>
+                    <p class="hnote"><b>Note</b>: A whitespace cannot appear between the number and the unit. However,
+                        if the
+                        value is 0, the unit can be omitted.</p>
+                    <p class="para">For some CSS properties, negative lengths are allowed.</p>
+                    <p class="para">There are two types of length units: <b>absolute</b> and <b>relative</b>.</p>
+                    <article class="uarticle">
+                        <h3>Absolute Units</h3>
+                        <p class="para">The absolute length units are fixed and a length expressed in any of these will
+                            appear
+                            as exactly that size.</p>
+                        <p class="para">Absolute length units are not recommended for use on screen, because screen
+                            sizes vary
+                            so much. However, they can be used if the output medium is known, such as for print layout.
+                        </p>
+                        <p class="para">* Pixels (px) are relative to the viewing device. For low-dpi devices, 1px is
+                            one device
+                            pixel (dot) of the display. For printers and high resolution screens 1px implies multiple
+                            device
+                            pixels.</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Unit</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>cm</td>
+                                    <td>centimeters</td>
+                                </tr>
+                                <tr>
+                                    <td>mm</td>
+                                    <td>millimeters</td>
+                                </tr>
+                                <tr>
+                                    <td>in</td>
+                                    <td>inches (1in = 96px = 2.54cm)</td>
+                                </tr>
+                                <tr>
+                                    <td>px *</td>
+                                    <td>pixels (1px = 1/96th of 1in)<br>It can be fixed.</td>
+                                </tr>
+                                <tr>
+                                    <td>pt</td>
+                                    <td>points (1pt = 1/72 of 1in)</td>
+                                </tr>
+                                <tr>
+                                    <td>pc</td>
+                                    <td>picas (1pc = 12 pt) </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+                    <p class="block-code">By default it takes html font-size<br>html{font-size:1em;}</p>
+                    <article class="uarticle">
+                        <h3>Relative Units</h3>
+                        <p class="para">Relative length units specify a length relative to another length property.
+                            Relative
+                            length units scale better between different rendering medium.</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Unit</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>em</td>
+                                    <td>Relative to the font-size of the element (2em means 2 times the size of the
+                                        current
+                                        font)<br>Its related from child(eg. 2em) to subchild (eg. 2em) to parent(eg.
+                                        1em) then
+                                        it multiples (1*2*2= 4em).</td>
+                                </tr>
+                                <tr>
+                                    <td>ex</td>
+                                    <td>Relative to the x-height of the current font (rarely used) </td>
+                                </tr>
+                                <tr>
+                                    <td>ch</td>
+                                    <td>Relative to the width of the "0" (zero) </td>
+                                </tr>
+                                <tr>
+                                    <td>rem</td>
+                                    <td>Relative to font-size of the root element<br>Its related from child(eg. 3rem) to
+                                        parent(eg. 1em) then it takes only (1*3=3rem).</td>
+                                </tr>
+                                <tr>
+                                    <td>vw</td>
+                                    <td>Relative to 1% of the width of the viewport*<br>It takes irrespective of screen
+                                        length.
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>vh</td>
+                                    <td>Relative to 1% of the height of the viewport*<br>It takes irrespective of screen
+                                        length.
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>vmin</td>
+                                    <td>Relative to 1% of viewport's* smaller dimension </td>
+                                </tr>
+                                <tr>
+                                    <td>vmax</td>
+                                    <td>Relative to 1% of viewport's* larger dimension </td>
+                                </tr>
+                                <tr>
+                                    <td>%</td>
+                                    <td>Relative to the parent element<br>It takes according to 0-100% screen</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+                    <p class="para">By default of website it will have in "em" for font-size.</p>
+                    <p class="para">For Your references We have <a
+                            href="http://zuga.net/articles/html-heading-elements/" target="_blank">zuga website</a>, <a
+                            href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Values_and_Units"
+                            target="_blank">MDN
+                            Website</a>.</p>
+
+
+
+                </section>
+                <hr>
+                <section>
+                    <H2>Difference between Article and Section <a
+                            href="https://www.geeksforgeeks.org/html/difference-between-article-tag-and-section-tag/">Refence
+                            Link</a></H2>
+                </section>
+                <hr>
+                <section>
+                    <h2>Box Models in CSS</h2>
+                    <img src="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_model/boxmodel.png"
+                        alt="box model" width="80%" height="40%" />
+                    <p class="para">Explanation of the different parts:</p>
+
+                    <li><b>Content</b> - The content of the box, where text and images appear</li>
+                    <li><b>Padding</b> - Clears an area around the content. The padding is transparent</li>
+                    <li><b>Border</b> - A border that goes around the padding and content</li>
+                    <li><b>Margin</b> - Clears an area outside the border. The margin is transparent</li>
+
+                    <p class="para">The box model allows us to add a border around elements, and to define space between
+                        elements.</p>
+
+
+                    <p class="para"><B>DIV</B>: The <b><i>div</i></b> HTML element is the generic container for flow
+                        content.
+                    </p>
+                    <div class="divm div1">
+                        <p class="para">Box Model IN CSS</p>
+                        <p class="hcode code1">.div{border: 4px solid rgb(243, 67, 155);
+                            /* padding: 10px 30px 20px 40; */
+                            padding: 10px;
+                            margin: 20px;}</p>
+
+                    </div>
+
+                </section>
+
+                <hr>
+                <section>
+                    <h2>Texts and Fonts in CSS<h2>
+                            <h3>Text Color</h3>
+                            <p class="para">The color property is used to set the color of the text. The color is
+                                specified by:
+                            </p>
+                            <ul>
+                                <li>a color name - like "red"</li>
+                                <li>a HEX value - like "#ff0000"</li>
+                                <li>an RGB value - like "rgb(255,0,0)"</li>
+                            </ul>
+                            <p class="para">In this example, we define both the background-color property and the color
+                                property:</p>
+                            <p class="block-code textcolor">This text is styled with some of the text formatting
+                                properties. The
+                                heading uses the text-align, text-transform, and color properties. The paragraph is
+                                indented,
+                                aligned, and the space between characters is specified. The underline is removed from
+                                this
+                                colored "Try it Yourself" link.</p>
+
+                            <h3>Text Alignment and Text Direction</h3>
+                            <p>In this chapter you will learn about the following properties:</h3>
+                            <ul>
+                                <li>text-align</li>
+                                <li>text-align-last</li>
+                                <li>direction</li>
+                                <li>unicode-bidi</li>
+                                <li>vertical-align</li>
+                            </ul>
+                            <p class="block-code texta1">This text is styled with some of the text formatting
+                                properties.</p>
+                            <p class="block-code texta2">The heading uses the text-align, text-transform, and color
+                                properties.
+                            </p>
+                            <p class="block-code texta2">The paragraph is indented, aligned, and the space between
+                                characters is
+                                specified.</p>
+                            <p class="block-code texta2">The underline is removed from this colored "Try it Yourself"
+                                link.</p>
+                            <h3>Text Decoration</h3>
+                            <p>In this chapter you will learn about the following properties:</h3>
+                            <ul>
+                                <li>text-decoration-line</li>
+                                <li>text-decoration-color</li>
+                                <li>text-decoration-style</li>
+                                <li>text-decoration-thickness</li>
+                                <li>text-decoration</li>
+                            </ul>
+                            <p class="block-code textd1">This text is styled with some of the text formatting
+                                properties.</p>
+                            <p class="block-code textd2">The heading uses the text-align, text-transform, and color
+                                properties.
+                            </p>
+                            <p class="block-code textd2">The paragraph is indented, aligned, and the space between
+                                characters is
+                                specified.</p>
+                            <p class="block-code textd3">The underline is removed from this colored "Try it Yourself"
+                                link.</p>
+                            <h3>Text Transformation</h3>
+                            <p>The text-transform property is used to specify uppercase and lowercase letters in a text.
+                            </p>
+                            <p class="block-code">This text is styled with some of the text formatting properties. The
+                                heading
+                                uses the text-align, text-transform, and color properties. The paragraph is indented,
+                                aligned,
+                                and the space between characters is specified. The underline is removed from this
+                                colored "Try
+                                it Yourself" link.</p>
+
+                            <h3>Text Spacing</h3>
+                            <p>In this topic you will learn about the following properties:</h3>
+                            <ul>
+                                <li>text-indent</li>
+                                <li>letter-spacing</li>
+                                <li>line-height</li>
+                                <li>word-spacing</li>
+                                <li>white-space</li>
+                            </ul>
+                            <p class="block-example">This text is styled with some of the text formatting properties.
+                            </p>
+                            <p class="block-example tsls"><b>Letter Spacing Example</b>: The heading uses the
+                                text-align,
+                                text-transform, and color properties.</p>
+                            <p class="block-example tsws"><b>Word Spacing and line-Height Example</b>: The paragraph is
+                                indented, aligned, and the space between characters is specified.</p>
+                            <p class="block-example tswhs">The underline is removed from this colored "Try it Yourself"
+                                link.
+                            </p>
+
+                            <h3>Text Shadow</h3>
+                            <p>The text-shadow property adds shadow to text.</p>
+                            <p class="block-example ts">This text is <span>styled with some of the text formatting
+                                    properties</span>. The heading uses the text-align, text-transform, and color
+                                properties.
+                                The paragraph is indented, aligned, and the space between characters is specified. The
+                                underline
+                                is removed from this colored "Try it Yourself" link.</p>
+                            <p class="block-code code1">text-shadow: 2px 2px 2px #fa1313;<br>Here first value indicates
+                                Horizontal shadow, second will be Vertical shadow and third one will be blur.</p>
+                            <p>For more in details <a href="https://www.w3schools.com/css/css_text.asp">Refer Link</a>.
+                            </p>
+                            <h3>Fonts</h3>
+                            <h3>Font Family</h3>
+                            <p>We can refer to this <a href="https://fonts.google.com/" target="_blank">Fonts</a>
+                                website for
+                                refernece.</p>
+                            <p class="block-example">For example we take, font-family:"Edu NSW ACT Hand Pre", cursive;
+                            </p>
+
+                </section>
+                <hr>
+                <section>
+                    <h2>Display in CSS</h2>
+                    <p class="para">The display property specifies the display behavior (the type of rendering box) of
+                        an
+                        element. We cover in display topic</p>
+                    <ul>
+                        <li>inline
+                            <p>For example:<br><span style="color: red;">Lorem ipsum dolor sit</span> <span
+                                    style="color: blue;">amet consectetur</span><span style="color: brown;">adipisicing
+                                    elit</span>, .</p>
+                            <p>Accusantium <a>placeat fugiat</a> autem adipisci assumenda cumque architecto quo.</p>
+                        </li>
+                        <li>block</li>
+                        <li>inline block<br>
+                            <img class="image1"
+                                src="https://c.ndtvimg.com/2021-12/8i58s0p_car_625x300_10_December_21.jpg" />
+                            <p>Here is the example for inline block(img:width:15%;height:20%;display:inline)</p>
+                        </li>
+                        <li>None</li>
+                    </ul>
+                    <p>For borders we can use pesticide website extension.</p>
+                    <h3>Property Values</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Value</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td>inline</td>
+                                <td>Displays an element as an inline element (like <b>span,a</b>). Any height and width
+                                    properties will have no effect. This is default.</td>
+                            </tr>
+                            <tr>
+                                <td>block</td>
+                                <td>Displays an element as a block element (like
+                                    <b>p(para),h1-h6,div,form,ul,ol,li</b>). It
+                                    starts on a new line, and takes up the whole width
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>inline-block</td>
+                                <td>Displays an element as an inline-level block (like <b>img</b>) container. The
+                                    element itself
+                                    is formatted as an inline element, but you can apply height and width values</td>
+                            </tr>
+                            <tr>
+                                <td>none</td>
+                                <td>The element is completely removed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="para">For more in detail <a href="https://www.w3schools.com/cssref/pr_class_display.php"
+                            target="_blank">Go to this Link</a> .</p>
+
+                    <p class="para">Nav </p>
+                    <nav>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">SignIn/SignUp</a></li>
+                        </ul>
+                    </nav>
+                    <p class="para">For changing colors, underlines:<br>ul>li>a{color:white;text-decoration:none;}</p>
+                    <p class="para">For getting side by side we can use like this
+                        example:<br>li{display:inline;align-items:end/text-align::right;}</p>
+                    <p class="para">animation/hover:li>a:hover{color:green}</p>
+
+                </section>
+                <hr>
+                <section>
+                    <h2>Positions in CSS</h2>
+                    <p class="para">The position CSS property sets how an element is positioned in a document. The top,
+                        right,
+                        bottom, and left physical properties and the inset-block-start, inset-block-end,
+                        inset-inline-start, and
+                        inset-inline-end flow-relative logical properties can be used to determine the final location of
+                        positioned elements.</p>
+                    <p class="para">The other definition : The position property specifies the type of positioning
+                        method used
+                        for an element (static, relative, fixed, absolute or sticky).</p>
+                    <p class="para">The position property specifies the type of positioning method used for an element.
+                        There
+                        are five different position values: </p>
+                    <ul>
+                        <li>static</li>
+                        <li>relative</li>
+                        <li>fixed</li>
+                        <li>absolute</li>
+                        <li>sticky</li>
+                    </ul>
+                    <p class="para">We can get ouput side by side class called "container":<br>easy method in writing
+                        inhtml
+                        code .container>.box*5</p>
+                    <div class="divm container">
+                        <div class="divm posbox static">Static</div>
+                        <div class="divm posbox rela">Relative</div>
+                        <div class="divm posbox abs1">Absolute</div>
+                        <div class="divm posbox fix1">Fixed</div>
+
+                        <div class="divm posbox sti">Sticky</div>
+                    </div>
+                    <p class="para">If we take container position:relative then, it is parent otherwise it takes as html
+                        as
+                        parent.</p>
+
+                </section>
+                <hr>
+                <section>
+                    <h2>Overflow, Float and Clear in CSS</h2>
+                    <h3>Overflow</h3>
+                    <p class="para">The CSS overflow property controls what happens to content that is too big to fit
+                        into an
+                        area.</p>
+                    <p class="para">The overflow property has the following values:</p>
+                    <ul>
+
+                        <li><b>visible</b> - Default. The overflow is not clipped. The content renders outside the
+                            element's
+                            box.</li>
+                        <li><b>hidden</b> - The overflow is clipped, and the rest of the content will be invisible.</li>
+                        <li><b>scroll</b> - The overflow is clipped, and a scrollbar is added to see the rest of the
+                            content.
+                        </li>
+                        <li><b>auto</b> - Similar to scroll, but it adds scrollbars only when necessary.</li>
+
+                    </ul>
+                    <div class="divm overflow">
+                        <p class="para">This text is really long and the height of its container is only 100 pixels.
+                            Therefore,
+                            a scrollbar is added to help the reader to scroll the content. Lorem ipsum dolor sit amet,
+                            consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore
+                            magna
+                            aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+                            suscipit
+                            lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in
+                            hendrerit in
+                            vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero
+                            eros et
+                            accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis
+                            dolore te
+                            feugait nulla facilisi. Nam liber tempor cum soluta nobis eleifend option congue nihil
+                            imperdiet
+                            doming id quod mazim placerat facer possim assum. Typi non habent claritatem insitam; est
+                            usus
+                            legentis in iis qui facit eorum claritatem.</p>
+
+                    </div>
+                    <p class="hcode"><b>Note:</b> The overflow property only works for block elements with a specified
+                        height.
+                    </p>
+                    <p class="hcode"><b>Note:</b>> In OS X Lion (on Mac), scrollbars are hidden by default and only
+                        shown when
+                        being used (even though "overflow:scroll" is set).</p>
+                    <p class="para"></p>
+                    <p class="para"></p>
+
+                    <h3>Float in css</h3>
+                    <p>The float property is used for positioning and formatting content e.g. let an image float left to
+                        the
+                        text in a container.</p>
+                    <p>The float property can have one of the following values:</p>
+                    <ul>
+                        <li><b>left</b> - The element floats to the left of its container</li>
+                        <li><b>right</b> - The element floats to the right of its container</li>
+                        <li><b>none</b> - The element does not float (will be displayed just where it occurs in the
+                            text). This
+                            is default</li>
+                        <li><b>inherit</b> - The element inherits the float value of its parent</li>
+                    </ul>
+                    <div class="divm container1">
+                        <div class="divm subcontainer"><img class="img1" src="https://placehold.co/100x200"
+                                alt="placeholder" />
+                            <p class="para">This text is really long and the height of its container is only 100 pixels.
+                                Therefore, a scrollbar is added to help the reader to scroll the content.</p>
+                        </div>
+                        <div class="divm subcontainer">
+                            <img class="img2" src="https://placehold.co/100x200" alt="placeholder" />
+                            <p class="para">This text is really long and the height of its container is only 100 pixels.
+                                Therefore, a scrollbar is added to help the reader to scroll the content. Lorem ipsum
+                                dolor sit
+                                amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet
+                                dolore
+                                magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                                ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel
+                                eum iriure
+                                dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu
+                                feugiat nulla
+                                facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum
+                                zzril
+                                delenit augue duis dolore te feugait nulla facilisi. Nam liber tempor cum soluta nobis
+                                eleifend
+                                option congue nihil imperdiet doming id quod mazim placerat facer possim assum. Typi non
+                                habent
+                                claritatem insitam; est usus legentis in iis qui facit eorum claritatem.</p>
+
+                        </div>
+                    </div>
+
+                    <p>In its simplest use, the float property can be used to wrap text around images.</p>
+                    <p class="para"></p>
+                    <h3>Clear</h3>
+                    <p class="para">The clear property controls the flow next to floated elements.
+
+                        The clear property specifies what should happen with the element that is next to a floating
+                        element.
+
+                        Tip: Also look at the float property.</p>
+                    <h4>CSS Syntax</h4>
+                    <p>clear: none|left|right|both|initial|inherit;</p>
+                    <div class="divm container1">
+                        <div class="divm subcontainer"><img class="img1" src="https://placehold.co/100x200"
+                                alt="placeholder" />
+                            <p class="para">This text is really long and the height of its container is only 100 pixels.
+                                Therefore, a scrollbar is added to help the reader to scroll the content.</p>
+                        </div>
+                        <div class="divm subcontainer">
+                            <img class="img2" src="https://placehold.co/100x200" alt="placeholder" />
+                            <p class="para1">This text is really long and the height of its container is only 100
+                                pixels.
+                                Therefore, a scrollbar is added to help the reader to scroll the content. Lorem ipsum
+                                dolor sit
+                                amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet
+                                dolore
+                                magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                                ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel
+                                eum iriure
+                                dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu
+                                feugiat nulla
+                                facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum
+                                zzril
+                                delenit augue duis dolore te feugait nulla facilisi. Nam liber tempor cum soluta nobis
+                                eleifend
+                                option congue nihil imperdiet doming id quod mazim placerat facer possim assum. Typi non
+                                habent
+                                claritatem insitam; est usus legentis in iis qui facit eorum claritatem.</p>
+
+                        </div>
+                    </div>
+
+                </section>
+                <hr>
+                <section>
+                    <h2>FlexBox in CSS</h2>
+                    <p class="para">Flexbox is short for the Flexible Box Layout module.</p>
+                    <p class="para">Flexbox is a layout method for arranging items in rows or columns.</p>
+                    <p class="para">Flexbox makes it easier to design a flexible responsive layout structure, without
+                        using
+                        float or positioning.</p>
+                    <div>
+                        <ul class="flexul">
+                            <li class="flexli">Static</li>
+                            <li class="flexli">Relative</li>
+                            <li class="flexli">Absolute</li>
+                            <li class="flexli">Fixed</li>
+                            <li class="flexli">Sticky</li>
+                        </ul>
+                    </div>
+                    <p class="para">The flex container becomes flexible by setting the display property to flex:</p>
+                    <p class="para">Example<br>.flex-container { display: flex; } </p>
+                    <p class="para">The CSS properties we use for the flex container are:</p>
+                    <ul>
+                        <li>flex-direction</li>
+                        <li>flex-wrap</li>
+                        <li>flex-flow</li>
+                        <li>justify-content</li>
+                        <li>align-items</li>
+                        <li>align-content</li>
+                    </ul>
+                    <p class="para">The flex-direction property specifies the display-direction of flex items in the
+                        flex
+                        container.</p>
+                    <p class="para"></p>
+                    <p class="para">The flex-direction property can have one of the following values:</p>
+                    <ul>
+                        <li>row</li>
+                        <li>column</li>
+                        <li>row-reverse</li>
+                        <li>column-reverse</li>
+                    </ul>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>row</span> value is the default value, and it displays the flex items
+                        horizontally
+                        (from left to right):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-direction: row;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items1">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>column</span> value displays the flex items vertically (from top to
+                        bottom):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-direction: column;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items2">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>row-reverse</span> value displays the flex items horizontally (but from
+                        right to
+                        left):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-direction: row-reverse;<br>}
+                    </p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items3">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>column-reverse</span> value displays the flex items vertically (but from
+                        bottom to
+                        top):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-direction:
+                        column-reverse;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items4">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <h4>The CSS flex-wrap Property</h4>
+                    <p class="para">The <span>flex-wrap</span> property specifies whether the flex items should wrap or
+                        not, if
+                        there is not enough room for them on one flex line.</p>
+                    <p class="para">The <span>flex-wrap</span> property can have one of the following values:</p>
+                    <ul>
+                        <li>nowrap</li>
+                        <li>wrap</li>
+                        <li>wrap-reverse</li>
+                    </ul>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The nowrap value specifies that the flex items will not wrap (this is default):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-wrap: nowrap;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items5">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>wrap</span> value specifies that the flex items will wrap if necessary:
+                    </p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-wrap: wrap;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items6">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>wrap-reverse</span> value specifies that the flex items will wrap if
+                        necessary, in
+                        reverse order:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-wrap: wrap-reverse;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items7">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <h4>The CSS flex-flow Property</h4>
+                    <p class="para">The <span>flex-flow</span> property is a shorthand property for setting both the
+                        flex-direction and flex-wrap properties.</p>
+                    <p class="para example">Example</p>
+
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>flex-flow: row wrap;<br>}</p>
+                    <div>
+                        <ul class="flexul1 items8a">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <h4>The CSS justify-content Property</h4>
+                    <p class="para">The <span>justify-content</span> property is used to align the flex items when they
+                        do not
+                        use all available space on the main-axis (horizontally).</p>
+                    <p class="para">The justify-content property can have one of the following values:</p>
+                    <ul>
+                        <li>center</li>
+                        <li>flex-start</li>
+                        <li>flex-end</li>
+                        <li>space-around</li>
+                        <li>space-between</li>
+                        <li>space-evenly</li>
+                    </ul>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>center</span> value positions the flex items in the center of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content: center;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items8">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>flex-start</span> value positions the flex items at the beginning of the
+                        container
+                        (this is default):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content: flex-start;<br>}
+                    </p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items9">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>flex-end</span> value positions the flex items at the end of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content: flex-end;<br>}
+                    </p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items10">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>space-around</span> value displays the flex items with space around them:
+                    </p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content:
+                        space-around;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items11">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>space-between</span> value displays the flex items with space between
+                        them:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content:
+                        space-between;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items12">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>space-evenly</span> value displays the flex items with equal space around
+                        them:
+                    </p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>justify-content:
+                        space-evenly;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items13">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <h4>The CSS align-items Property</h4>
+                    <p class="para">The <span>align-items</span> property is used to align the flex items when they do
+                        not use
+                        all available space on the cross-axis (vertically).</p>
+                    <p class="para">The align-items property can have one of the following values:</p>
+                    <ul>
+                        <li>center</li>
+                        <li>flex-start</li>
+                        <li>flex-end</li>
+                        <li>stretch</li>
+                        <li>baseline</li>
+                        <li>normal</li>
+                    </ul>
+                    <p class="para">In the following examples we use a 200 pixels high container, to better demonstrate
+                        the
+                        align-items property.</p>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>center</span> value positions the flex items in the middle of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 200px;<br>align-items:
+                        center;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items14">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>flex-start</span> value positions the flex items at the top of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 200px;<br>align-items:
+                        flex-start;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items15">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>flex-end</span> value positions the flex items at the bottom of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 200px;<br>align-items:
+                        flex-end;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items16">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>stretch</span> value stretches the flex items to fill the container (this
+                        is equal
+                        to "normal" which is default):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 200px;<br>align-items:
+                        stretch;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items17">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">The <span>baseline</span> value positions the flex items at the baseline of the
+                        container:
+                    </p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 200px;<br>align-items:
+                        baseline;<br>}</p>
+                    <p class="para">Note: The example uses different font-size to demonstrate that the items gets
+                        aligned by the
+                        text baseline:</p>
+                    <div>
+                        <ul class="flexul1 items18">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                        </ul>
+                    </div>
+                    <h4>The CSS align-content Property</h4>
+                    <p class="para">The align-content property is used to align the flex lines.</p>
+                    <p class="para">The align-content property is similar to align-items, but instead of aligning flex
+                        items, it
+                        aligns the flex lines.</p>
+                    <p class="para">The align-content property can have one of the following values:</p>
+                    <ul>
+                        <li>center</li>
+                        <li>stretch</li>
+                        <li>flex-start</li>
+                        <li>flex-end</li>
+                        <li>space-around</li>
+                        <li>space-between</li>
+                        <li>space-evenly</li>
+                    </ul>
+                    <p class="para">In the following examples we use a 600 pixels high container, with the flex-wrap
+                        property
+                        set to wrap, to better demonstrate the align-content property.</p>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With center, the flex lines are packed toward the center of the container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: center;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items19">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With stretch, the flex lines stretch to take up the remaining space of the container
+                        (this
+                        is default):</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: stretch;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items20">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With flex-start, the flex lines are packed toward the start of the container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: flex-start;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items21">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With flex-end, the flex lines are packed toward the end of the container: </p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: flex-end;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items22">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With space-between, the space between the flex lines are equal, but the first item
+                        is flush
+                        with the start edge of the container, and the last item is flush with the end edge of the
+                        container:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: space-between;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items23">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With space-around, the space between the flex lines are equal, but the space before
+                        the
+                        first item and after the last item is set to half of the space between the flex lines:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: space-around;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items24">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para example">Example</p>
+
+                    <p class="para">With space-evenly, the flex lines are evenly distributed in the flex container, with
+                        equal
+                        space on top, bottom and between:</p>
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height: 600px;<br>flex-wrap:
+                        wrap;<br>align-content: space-evenly;<br>}</p>
+                    <p class="para">Result:</p>
+                    <div>
+                        <ul class="flexul1 items25">
+                            <li class="flexli">1</li>
+                            <li class="flexli">2</li>
+                            <li class="flexli">3</li>
+                            <li class="flexli">4</li>
+                            <li class="flexli">5</li>
+                            <li class="flexli">6</li>
+                            <li class="flexli">7</li>
+                            <li class="flexli">8</li>
+                            <li class="flexli">9</li>
+                        </ul>
+                    </div>
+                    <p class="para">Perfect Centering</p>
+                    <p class="para">In the following example we will solve a common style problem: perfect centering.
+                    </p>
+                    <p class="para">SOLUTION: Set both the justify-content and align-items properties to center, and the
+                        flex
+                        item will be perfectly centered:</p>
+                    <p class="para example">Example</p>
+
+                    <p class="block-code code1">.flex-container {<br>display: flex;<br>height:
+                        300px;<br>justify-content:
+                        center;<br>align-items: center;<br>}</p>
+
+                    <p class="para"></p>
+                    <p class="para"></p>
+
+                </section>
+                <hr>
+                <section>
+                    <h2>Grid in CSS</h2>
+                    <p class="para">The Grid Layout Module offers a grid-based layout system, with rows and columns.</p>
+                    <p class="para">The Grid Layout Module allows developers to easily create complex web layouts.</p>
+                    <p class="para">The Grid Layout Module makes it easier to design a responsive layout structure,
+                        without
+                        using float or positioning.</p>
+                    <div class="divm hnote">
+                        <p class="para"><b><span>Grid vs. Flexbox</span></b></p>
+                        <p class="para">The CSS Grid Layout should be used for two-dimensional layout, with rows AND
+                            columns.
+                        </p>
+                        <p class="para">The CSS Flexbox Layout should be used for one-dimensional layout, with rows OR
+                            columns.
+                        </p>
+                    </div>
+                    <div class="divm container1">
+                        <div class="divm box" id="box-1">box-1</div>
+                        <div class="divm box" id="box-2">box-2</div>
+                        <div class="divm box" id="box-3">box-3</div>
+                        <div class="divm box" id="box-4">box-4</div>
+                        <div class="divm box" id="box-5">box-5</div>
+                        <div class="divm box" id="box-6">box-6</div>
+                        <div class="divm box" id="box-7">box-7</div>
+                        <div class="divm box" id="box-8">box-8</div>
+                        <div class="divm box" id="box-9">box-9</div>
+                        <div class="divm box" id="box-10">box-10</div>
+                        <div class="divm box" id="box-11">box-11</div>
+                        <div class="divm box" id="box-12">box-12</div>
+                    </div>
+                    <p>fr/auto</p>
+                    <p>grid-template-columns:repeat(auto-fill,auto)<br>grid-template-columns:auto auto for this we use
+                        grid-template-columns:2fr 1fr</p>
+                    <p> grid-auto-rows : It avoid first 3 boxes and apply for rest as the default height over there.</p>
+                    <p>For align-content default value will be <b><span>stretch</span></b></p>
+                    <p>For more in detail refer <a href="https://www.w3schools.com/css/css_grid.asp"
+                            target="_blank">Link</a>.
+                    </p>
+                    <hr>
+                    <section>
+                        <h2>Grid Portfolio in CSS</h2>
+                        <p class="para">Here the example for grid portfolio:</p>
+
+                        <p class="para">Definition and Usage
+
+                            The flex-basis property specifies the initial length of a flexible item.
+
+                            Note: If the element is not a flexible item, the flex-basis property has no effect.
+
+                        </p>
+                        <div class="container1a">
+                            <div class="left">
+                                <h2>Natural Resources</h2>
+                                <img class="cart-items1"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK3-hySLwf-le1e9sewSgSR_fptmeLnO4SKQ&s"
+                                    alt="NR" />
+                                <p>Natural resources refer to those resources which exist on the planet, independent of
+                                    the
+                                    activities and actions of humans. Some common examples of natural resources include
+                                    sunlight, water, soil, stone, plants, fossil fuels, etc.</p>
+                            </div>
+                            <div class="right">
+
+                                <div class="cart-items row-2"
+                                    style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsY1AUEigoejmEf1MM9iHitpeWYV4pm9DoSA&s);">
+                                    Sun</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://upload.wikimedia.org/wikipedia/commons/f/f3/Tongass_national_forest_juneau_img_7501.jpg);">
+                                    Forest</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKEUDK8iadgi6X5NsBM4A5THi8MPKv3xyZA&s);">
+                                    Rock</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://www.illinoisscience.org/wp-content/uploads/2023/03/Minerals.png);">
+                                    Minerals</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://sustainable-earth.org/wp-content/uploads/AOE-Blog-Organic-Soil-e1678985025262.jpeg);">
+                                    Soil</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://geographicbook.com/wp-content/uploads/2024/02/air.jpg);">
+                                    Air</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://static.toiimg.com/thumb/msid-112591947,width-1280,height-720,imgsize-2336824,resizemode-6,overlay-toi_sw,pt-32,y_pad-40/photo.jpg);">
+                                    Oil</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://images.ctfassets.net/isq5xwjfoz2m/79XzerAoJ9fe7bhJ3lseOg/c444427477bfaaa5ae3a4bcef8ab1045/AdobeStock_255036539__1_.jpeg?w=996&h=548&fl=progressive&q=80&fm=jpg);">
+                                    Water</div>
+
+                            </div>
+                        </div>
+                    </section>
+                    <hr>
+                    <section>
+                        <h2>Media Queries in CSS</h2>
+                        <p>Media queries allow you to apply CSS styles depending on a device's media type (such as print
+                            vs.
+                            screen) or other features or characteristics such as screen resolution or orientation,
+                            aspect ratio,
+                            browser viewport width or height, user preferences such as preferring reduced motion, data
+                            usage, or
+                            transparency.</p>
+                        <p class="para">The @media rule, introduced in CSS2, made it possible to define different style
+                            rules
+                            for different media types.</p>
+                        <p class="para">Media queries can be used to check many things, such as:</p>
+                        <ul>
+                            <li>widthand height of the viewport</li>
+                            <li>orientation of the viewport (landscape or portrait)</li>
+                            <li>resolution</li>
+                        </ul>
+                        <p><span>Hamburg</span>: Navbar is different from each dervice, for smaller devices navigation
+                            bar the
+                            navbar is being changed into <span>Hamburg</span>.</p>
+                        <h3>CSS Media Types</h3>
+                        <table>
+                            <tr>
+                                <td><b>Value</b></td>
+                                <td><b>Description</b></td>
+                            </tr>
+                            <tr>
+                                <td>all</td>
+                                <td>Used for all media type devices</td>
+                            </tr>
+                            <tr>
+                                <td>print</td>
+                                <td>Used for print preview mode</td>
+                            </tr>
+                            <tr>
+                                <td>screen</td>
+                                <td>Used for computer screens, tablets, smart-phones etc.</td>
+                            </tr>
+                        </table>
+                        <h3>CSS Common Media Features</h3>
+                        <p class="para">Here are some commonly used media features:</p>
+                        <table>
+                            <tr>
+                                <td><b>Value</b></td>
+                                <td><b>Description</b></td>
+                            </tr>
+                            <tr>
+                                <td>orientation</td>
+                                <td>Orientation of the viewport. Landscape or portrait</td>
+                            </tr>
+                            <tr>
+                                <td>max-height</td>
+                                <td>Maximum height of the viewport</td>
+                            </tr>
+                            <tr>
+                                <td>min-height</td>
+                                <td>Minimum height of the viewport</td>
+                            </tr>
+                            <tr>
+                                <td>height</td>
+                                <td>Height of the viewport (including scrollbar)</td>
+                            </tr>
+                            <tr>
+                                <td>max-width</td>
+                                <td>Maximum width of the viewport</td>
+                            </tr>
+                            <tr>
+                                <td>min-width</td>
+                                <td>Minimum width of the viewport</td>
+                            </tr>
+                            <tr>
+                                <td>width</td>
+                                <td>Width of the viewport (including scrollbar)</td>
+                            </tr>
+                        </table>
+                        <h4>Formal Syntax</h4>
+                        <p class="para"> @media (media-query-list) { <rule-list> } </p>
+                        <h4>Media Query Syntax</h4>
+                        <p class="para">A media query consists of a media type and can contain one or more media
+                            features, which
+                            resolve to either true or false.</p>
+                        <p class="para">@media not|only mediatype and (media feature) and (media feature)
+                            {<br><br>CSS-Code;<br>}</p>
+                        <div class="divm hnote">
+                            <p class="para">The mediatype is optional (if omitted, it will be set to all). However, if
+                                you use
+                                not or only, you must also specify a mediatype.</p>
+                            <p class="para">The result of the query is true if the specified media type matches the type
+                                of
+                                device the document is being displayed on and all media features in the media query are
+                                true.
+                                When a media query is true, the corresponding style sheet or style rules are applied,
+                                following
+                                the normal cascading rules.</p>
+                            <p class="para">Meaning of the not, only, and and keywords:</p>
+                            <p class="para"><span>not</span>: This keyword inverts the meaning of an entire media query.
+                            </p>
+                            <p class="para"><span>only</span>: This keyword prevents older browsers that do not support
+                                media
+                                queries from applying the specified styles. It has no effect on modern browsers.</p>
+                            <p class="para"><span>and</span>: This keyword combines a media type and one or more media
+                                features.
+                            </p>
+                        </div>
+                        <p class="para">You can also link to different stylesheets for different media and different
+                            widths of
+                            the browser window (viewport):</p>
+                        <div class="block-code">
+                            <p class="para">link rel="stylesheet" media="print" href="print.css"></p>
+                            <p class="para">link rel="stylesheet" media="screen" href="screen.css"></p>
+                            <p class="para">link rel="stylesheet" media="screen and (min-width: 480px)"
+                                href="example1.css"></p>
+                            <p class="para">link rel="stylesheet" media="screen and (min-width: 701px) and (max-width:
+                                900px)"
+                                href="example2.css"></p>
+                            <p class="para">etc....</p>
+                        </div>
+                        <p class="para">Media Queries Simple Examples</p>
+                        <p class="para">One way to use media queries is to have an alternate CSS section right inside
+                            your style
+                            sheet.</p>
+                        <p class="para">The following example changes the background-color to lightgreen if the viewport
+                            is 480
+                            pixels wide or wider (if the viewport is less than 480 pixels, the background-color will be
+                            pink):
+                        </p>
+
+                        <p class="para example">Example</p>
+                        <p class="block-example">@media screen and (min-width: 480px) {<br><br>body {<br><br>
+                            background-color:
+                            lightgreen;<br>}<br>}</p>
+
+                        <p class="para">The following example shows a menu that will float to the left of the page if
+                            the
+                            viewport is 480 pixels wide or wider (if the viewport is less than 480 pixels, the menu will
+                            be on
+                            top of the content):</p>
+                        <p class="para example">Example</p>
+                        <p class="block-example">@media screen and (min-width: 480px) {<br><br>#leftsidebar {width:
+                            200px;
+                            float: left;}<br>#main {margin-left: 216px;}<br>}</p>
+
+                        <h4>Sample example for different types of media</h4>
+                        <div class="container1a">
+                            <div class="left">
+                                <h2>Natural Resources</h2>
+                                <img class="cart-items1"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK3-hySLwf-le1e9sewSgSR_fptmeLnO4SKQ&s"
+                                    alt="NR" />
+                                <p>Natural resources refer to those resources which exist on the planet, independent of
+                                    the
+                                    activities and actions of humans. Some common examples of natural resources include
+                                    sunlight, water, soil, stone, plants, fossil fuels, etc.</p>
+                            </div>
+                            <div class="right">
+
+                                <div class="cart-items row-2"
+                                    style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsY1AUEigoejmEf1MM9iHitpeWYV4pm9DoSA&s);">
+                                    Sun</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://upload.wikimedia.org/wikipedia/commons/f/f3/Tongass_national_forest_juneau_img_7501.jpg);">
+                                    Forest</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqKEUDK8iadgi6X5NsBM4A5THi8MPKv3xyZA&s);">
+                                    Rock</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://www.illinoisscience.org/wp-content/uploads/2023/03/Minerals.png);">
+                                    Minerals</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://sustainable-earth.org/wp-content/uploads/AOE-Blog-Organic-Soil-e1678985025262.jpeg);">
+                                    Soil</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://geographicbook.com/wp-content/uploads/2024/02/air.jpg);">
+                                    Air</div>
+                                <div class="cart-items"
+                                    style="background-image: url(https://static.toiimg.com/thumb/msid-112591947,width-1280,height-720,imgsize-2336824,resizemode-6,overlay-toi_sw,pt-32,y_pad-40/photo.jpg);">
+                                    Oil</div>
+                                <div class="cart-items col-2"
+                                    style="background-image: url(https://images.ctfassets.net/isq5xwjfoz2m/79XzerAoJ9fe7bhJ3lseOg/c444427477bfaaa5ae3a4bcef8ab1045/AdobeStock_255036539__1_.jpeg?w=996&h=548&fl=progressive&q=80&fm=jpg);">
+                                    Water</div>
+
+                            </div>
+                        </div>
+
+                        <p class="block-code code1"> @media (width <= 500px){ <br> .container1a{
+                                <br> flex-direction: column;
+                                <br> }
+                                <br> .right{
+                                <br> width: 100%;
+                                <br> }
+                                <br> .cart-items{
+                                <br> grid-row: span 1;
+                                <br> grid-column: span 4;
+                                <br> }
+                                <br> .cart-items1{
+                                <br> width: 100%;
+                                <br> }
+                                <br> }</p>
+
+                    </section>
+                    <hr>
+                    <section>
+                        <h2>CSS Variables</h2>
+                        <p class="para">To avoid repeating the same instruction for two amount of time , we're repeating
+                            the
+                            same thing two amount of time , which goies and having a redundsncy codeduplicate code.</p>
+                        <p class="para">I you want to change the color here, and if Ichange the color from the
+                            particular line
+                            from one color to other then we need to change where we don't have proper integity
+                            maintained over
+                            the correct,might be some chances where we might forgot to update at the second line correct
+                            at the
+                            second time,so in order to trackle these kind of situations,we do have css variables used.
+                        </p>
+                        <p>There are 2 types of <span>css Variables</span>:</p>
+                        <ul>
+                            <li>Local Variable</li>
+                            <li>Gobal/root Variable</li>
+                        </ul>
+
+                        <div class="containernv">
+                            <h1>Land-Based Adventures</h1>
+                            <div class="boxnv">
+                                <h2 class="h2nv">Trekking and Hiking</h2>
+                                <p>Explore scenic trails, mountains, and forests, from the Himalayas to the Scottish
+                                    Highlands.
+                                </p>
+                            </div>
+                            <div class="boxnv">
+                                <h2 class="h2nv">Rock Climbing</h2>
+                                <p>Challenge yourself with climbs of varying difficulty, from beginner-friendly routes
+                                    to more
+                                    advanced ascents. </p>
+                            </div>
+                            <div class="boxnv">
+                                <h2 class="h2nv">Mountain Biking</h2>
+                                <p>Experience the thrill of downhill trails or adventurous cross-country routes. </p>
+                            </div>
+                            <h3 class="h3nv">Sample Example of Heading</h3>
+                        </div>
+                        <p>We wil see after css variables is used in example.</p>
+                        <h4>Local Variable</h4>
+                        <p>The values of parent properties will not be applicable to outside of it,so we can go with
+                            default
+                            values.</p>
+                        <p class="hnote">for default value we use var(parent property color, chossen default any
+                            color(eq:pink))
+                        </p>
+                        <div class="containernv">
+                            <h1>Land-Based Adventures</h1>
+                            <div class="boxv">
+                                <h2 class="h2v">Trekking and Hiking</h2>
+                                <p>Explore scenic trails, mountains, and forests, from the Himalayas to the Scottish
+                                    Highlands.
+                                </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Rock Climbing</h2>
+                                <p>Challenge yourself with climbs of varying difficulty, from beginner-friendly routes
+                                    to more
+                                    advanced ascents. </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Mountain Biking</h2>
+                                <p>Experience the thrill of downhill trails or adventurous cross-country routes. </p>
+                            </div>
+                            <h3 class="h3v">Sample Example of Heading</h3>
+                        </div>
+                        <p>The values of parent properties will applicable to child.</p>
+                        <div class="containernv">
+                            <h1>Land-Based Adventures</h1>
+                            <div class="boxv">
+                                <h2 class="h2v">Trekking and Hiking</h2>
+                                <p>Explore scenic trails, mountains, and forests, from the Himalayas to the Scottish
+                                    Highlands.
+                                </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Rock Climbing</h2>
+                                <p>Challenge yourself with climbs of varying difficulty, from beginner-friendly routes
+                                    to more
+                                    advanced ascents. </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Mountain Biking</h2>
+                                <p>Experience the thrill of downhill trails or adventurous cross-country routes. </p>
+                                <h3 class="h3v">Sample Example Heading Is inside the of parent.</h3>
+                            </div>
+
+                        </div>
+                        <p class="block-code"> .boxv{<br>
+                            padding: 20px;<br>
+                            --bckgd-color: rgb(255, 145, 0);<br>
+                            }<br>
+                            .h2v{<br>
+                            background-color: var(--bckgd-color);<br>
+                            }<br>
+                            .h3v{<br>
+                            color: black;<br>
+                            /* for default value we use var(parent property color, chossen default any color(eq:pink))
+                            */<br>
+                            background-color: var(--bckgd-color, rgb(204, 56, 184));<br>
+                            }</p>
+                        <div class="containerv">
+                            <h1>Land-Based Adventures</h1>
+                            <div class="boxv">
+                                <h2 class="h2v">Trekking and Hiking</h2>
+                                <p>Explore scenic trails, mountains, and forests, from the Himalayas to the Scottish
+                                    Highlands.
+                                </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Rock Climbing</h2>
+                                <p>Challenge yourself with climbs of varying difficulty, from beginner-friendly routes
+                                    to more
+                                    advanced ascents. </p>
+                            </div>
+                            <div class="boxv">
+                                <h2 class="h2v">Mountain Biking</h2>
+                                <p>Experience the thrill of downhill trails or adventurous cross-country routes. </p>
+                                <h3 class="h3v">Sample Example Heading Is inside the of parent.</h3>
+                            </div>
+
+                        </div>
+                        <p class="block-code"> .containerv{<br>
+                            padding: 30px;<br>
+                            background-color: rgb(252, 167, 216);<br>
+                            --text-color:rgb(125, 125, 243);<br>
+                            }<br>
+                            .boxv{<br>
+                            padding: 20px;<br>
+                            --bckgd-color: #ff9100;<br>
+                            }<br>
+                            .h2v{<br>
+                            background-color: var(--bckgd-color);<br>
+                            color:var(--text-color);<br>
+                            }<br>
+                            .h3v{<br>
+                            color: black;<br>
+                            /* for default value we use var(parent property color, chossen default any color(eq:pink))
+                            */<br>
+                            background-color: var(--bckgd-color, rgb(204, 56, 184));<br>
+                            color:var(--text-color);<br>
+                            }</p>
+                        <h4>Gobal/Root Variable</h4>
+                        <div class="containergv dark">
+                            <h1>Land-Based Adventures</h1>
+                            <div class="boxgv">
+                                <h2 class="h2gv">Trekking and Hiking</h2>
+                                <p>Explore scenic trails, mountains, and forests, from the Himalayas to the Scottish
+                                    Highlands.
+                                </p>
+                            </div>
+                            <div class="boxgv">
+                                <h2 class="h2gv">Rock Climbing</h2>
+                                <p>Challenge yourself with climbs of varying difficulty, from beginner-friendly routes
+                                    to more
+                                    advanced ascents. </p>
+                            </div>
+                            <div class="boxgv">
+                                <h2 class="h2gv">Mountain Biking</h2>
+                                <p>Experience the thrill of downhill trails or adventurous cross-country routes. </p>
+                                <h3 class="h3gv">Sample Example Heading Is inside the of parent.</h3>
+                            </div>
+                            <h3 class="h3gv">Sample Example Heading Is inside the of parent.</h3>
+                        </div>
+                        <p class="block-code"> .containerv{<br>
+                            padding: 30px;<br>
+                            background-color: rgb(252, 167, 216);<br>
+                            --text-color:rgb(125, 125, 243);<br>
+                            }<br>
+                            .boxv{<br>
+                            padding: 20px;<br>
+                            --bckgd-color: #ff9100;<br>
+                            }<br>
+                            .h2v{<br>
+                            background-color: var(--bckgd-color);<br>
+                            color:var(--text-color);<br>
+                            }<br>
+                            .h3v{<br>
+                            color: black;<br>
+                            background-color: var(--bckgd-color, rgb(204, 56, 184));<br>
+                            color:var(--text-color);<br>
+                            }<br>or<br>we can apply through class also;<br>
+                            .dark{<br>
+                            --secondary-bckgd-color:#1b1a1a;<br>
+                            --cart-heading-color: #ec4c4c;<br>
+                            --para-color:#f5e6e6;<br>
+                            }</p>
+                    </section>
+                    <hr>
+                    <section>
+                        <h2>Transform in CSS</h2>
+                        <p class="para">The transform property applies a 2D or 3D transformation to an element. This
+                            property
+                            allows you to rotate, scale, move, skew, etc., elements.</p>
+                        <h4>Syntax</h4>
+                        <p class="hnote">transform: none|transform-functions|initial|inherit;</p>
+                        <p>Lets lists some of the propety values:</p>
+                        <table>
+                            <tr>
+                                <td>translate(x,y)</td>
+                                <td>Defines a 2D translation</td>
+                            </tr>
+                            <tr>
+                                <td>translate3d(x,y,z)</td>
+                                <td>Defines a 3D translation</td>
+                            </tr>
+                            <tr>
+                                <td>scale(x,y)</td>
+                                <td>Scales an element horizontally and vertically (either to shrink or expand the
+                                    property width
+                                    and height)</td>
+                            <tr>
+                                <td>scale3d(x,y,z)</td>
+                                <td>Defines a 3D scale transformation</td>
+                            </tr>
+                            <tr>
+                                <td>rotate(angle)</td>
+                                <td>Defines a 2D rotation, the angle is specified in the parameter</td>
+                            <tr>
+                                <td>rotate3d(x,y,z,angle)</td>
+                                <td>Defines a 3D rotation</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2"><span>For more in details <a
+                                            href="https://www.w3schools.com/cssref/css3_pr_transform.php">reference
+                                            here</a>.</span></td>
+                            </tr>
+                        </table>
+                        <div class="transform">
+                            <div class="transform1">
+                                <h2>scale</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: scale(1.2);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>scalex</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: scalex(0.7);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>scaley</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: scaleY(1.3);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>scalex, scaley</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: scalex(0.8) scaleY(0.5);">Box</div>
+                                </div>
+                            </div>
+
+
+                            <div class="transform1">
+                                <h2>skew</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: skew(25deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>skewx</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: skewX(45deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>skewy</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: skewY(60deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>skewx,skewy</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: skewX(25deg) skewY(45deg);">Box</div>
+                                </div>
+                            </div>
+
+
+                            <div class="transform1">
+                                <h2>translate</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: translate(10%);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>translatex</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: translateX(20px);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>translatey</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: translateY(30%);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>translatex,y</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: translateX(20%) translateY(20px);">
+                                        Box</div>
+                                </div>
+                            </div>
+
+
+                            <div class="transform1">
+                                <h2>rotate</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: rotate(20deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>rotatex</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: rotateX(45deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>rotatey</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform: rotatey(50deg);">Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>SSTR</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container"
+                                        style="transform: rotate(35deg) scale(0.8) skew(40deg) translate(20px);">
+                                        Box</div>
+                                </div>
+                            </div>
+
+
+                            <div class="transform1">
+                                <h2>transform origin(top)</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform-origin: top;">
+                                        Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>transform origin</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container" style="transform-origin: 40% 30%;">
+                                        Box</div>
+                                </div>
+                            </div>
+                            <div class="transform1">
+                                <h2>transform(hover)</h2>
+                                <div class="outter-container">
+                                    <div class="inner-container hover" style="transition: 0.4s ease;">
+                                        Box</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                    <hr>
+                    <section>
+                        <h2>Tranistion in CSS</h2>
+                        <p class="para">CSS transitions allows you to change property values smoothly, over a given
+                            duration.
+                        </p>
+                        <p>The following are properties.</p>
+                        <ul>
+                            <li>transition</li>
+                            <li>transition-delay</li>
+                            <li>transition-duration</li>
+                            <li>transition-property</li>
+                            <li>transition-timing-function</li>
+                        </ul>
+                        <p>To create a transition effect, you must specify two things:</p>
+
+                        <ul>
+                            <li>the CSS property you want to add an effect to</li>
+                            <li>the duration of the effect</li>
+                        </ul>
+
+                        <p class="hnote"><b>Note</b>: If the duration part is not specified, the transition will have no
+                            effect,
+                            because the
+                            default value is 0.</p>
+                        <h4>Transition</h4>
+                        <p class="para">The transition and transition-duration are similar but transition takes short in
+                            time.
+                        </p>
+                        <div class="transition-box" style="transition: 1s;">Hello World</div>
+                        <h4>Transition duration</h4>
+                        <p class="para">The transition-duration are similar but transition takes short in time.</p>
+                        <div class="transition-box" style="transition-duration: 1s;">Hello World</div>
+                        <h4>Transition delay</h4>
+                        <p class="para">The transition and transition-duration are similar but transition takes short in
+                            time.
+                        </p>
+                        <div class="transition-box" style="transition-delay: 2s;">Hello World</div>
+                        <h4>Transition property</h4>
+                        <p class="para">The transition and transition-duration are similar but transition takes short in
+                            time.
+                        </p>
+                        <div class="transition-box" style="transition-property: background-color;">Hello World</div>
+                        <p class="para">The transition property we can also choose,this will improve our cpu.</p>
+                        <div class="transition-box" style="transition-property: all;">Hello World</div>
+                        <h4>Transition Timing Function</h4>
+                        <p class="para">When we change from origin to destiny is called as transition timing function.
+                        </p>
+                        <div class="transition-box" style="transition-timing-function: ease;">Hello World</div>
+                        <p>For further details we can <a
+                                href="https://developer.mozilla.org/en-US/docs/Web/CSS/transition">Consider this
+                                Link</a>.</p>
+                        <p>Let us take another example with navbar</p>
+                        <nav>
+                            <ul class="nlist">
+                                <list class="nitem">Home</list>
+                                <list class="nitem">About Us</list>
+                                <list class="nitem">Contact Us</list>
+                                <list class="nitem">Pricing</list>
+                            </ul>
+                        </nav>
+
+
+                    </section>
+                    <hr>
+                    <section>
+                        <h2>Keyframe Animations</h2>
+                        <p class="para">An animation lets an element gradually change from one style to another. CSS
+                            allows animation of
+                            HTML elements without using JavaScript!</p>
+
+                        <ul>
+
+                            <li>@keyframes</li>
+                            <li>animation-name</li>
+                            <li>animation-duration</li>
+                            <li>animation-delay</li>
+                            <li>animation-iteration-count</li>
+                            <li>animation-direction</li>
+                            <li>animation-timing-function</li>
+                            <li>animation-fill-mode</li>
+                            <li>animation</li>
+
+                        </ul>
+                        <h4>KeyFrame</h4>
+                        <p>When you specify CSS styles inside the @keyframes rule, the animation will gradually change
+                            from the current
+                            style to the new style at certain times.</p>
+
+                        <h4>Animation Name</h4>
+                        <div class="boxnv">
+                            <div class="outter-container1">
+                                <div class="inner-container1"></div>
+                            </div>
+                        </div>
+                        <p class="para">For multiple properties need we can use as follow example:</p>
+                        <p class="block-code">.inner-container1{<br>
+                            margin: 0px;<br>
+                            width: 80px;<br>
+                            height: 80px;<br>
+                            background-color: #ad6008;<br>
+                            animation-name: moveItems<br>
+                            animation-duration: 4s;<br>
+                            animation-delay: 2s;<br>
+                            animation-iteration-count: infinite;<br>
+                            animation-timing-function: linear;<br>
+                            animation-direction: alternate;<br>
+                            animation-fill-mode: both;<br>
+                            }<br>
+                            @keyframes moveItems{<br>
+                            0%{transform: translate(0, 0); background-color: #ad6008;}<br>
+                            25%{transform: translate(200px, 0); background-color: #06a34c; border-radius: 50%;}<br>
+                            50%{transform: translate(200px, 200px); background-color: #5f0505;}<br>
+                            75%{transform: translate(0, 200px); background-color: #14ccda;}<br>
+                            } </p>
+                        <p class="para">If we need only two changes then we can use as follow example:</p>
+                        <p class="block-code"> .inner-container1{<br>
+                            margin: 0px;<br>
+                            width: 80px;<br>
+                            height: 80px;<br>
+                            background-color: #ad6008;<br>
+                            animation-name: orbit;<br>
+                            animation-duration: 4s;<br>
+                            animation-delay: 2s;<br>
+                            animation-iteration-count: infinite;<br>
+                            animation-timing-function: linear;<br>
+                            animation-direction: alternate;<br>
+                            animation-fill-mode: both;<br>
+                            }<br>
+
+                            @keyframes slide-in {<br>
+                            0%{<br>
+                            transform: translate(-200px);<br>
+                            }<br>
+                            100%{<br>
+                            transform: translate(200px);<br>
+                            }<br>
+                            } <br>
+                            <br> or <br><br>
+                            @keyframes orbit {<br>
+                            from {<br>
+                            transform: translate(-200px);<br>
+                            }<br>
+                            <br>
+                            to {<br>
+                            transform: translate(200px);<br>
+                            }<br>
+                            }
+                        </p>
+                        <div class="boxnv">
+                            <div class="outter-container1">
+                                <div class="animatecart"></div>
+                            </div>
+                        </div>
+                        <p>For Further examples of animation:</p>
+                        <p class="block-code"> .outter-container1a{<br>
+                            width: 280px;<br>
+                            height: 280px;<br>
+                            /* background-color: #e469bb; */<br>
+                            border: 3px solid black;<br>
+                            margin: auto;<br>
+                            border-radius: 50%;<br>
+                            animation: cartanimation 2s linear 2s infinite ;<br>
+                            }<br>
+                            .inner-container1a{<br>
+                            margin: 0px;<br>
+                            width: 80px;<br>
+                            height: 80px;<br>
+                            background-color: #ad6008;<br>
+                            border-radius: 50%;<br>
+                            animation: cartanimation 2s linear 2s infinite ;<br>
+                            /* animation-name: cartanimation;<br>
+                            animation-duration: 4s;<br>
+                            animation-delay: 2s;<br>
+                            animation-iteration-count: infinite;<br>
+                            animation-timing-function: linear;<br>
+                            animation-direction: alternate;<br>
+                            animation-fill-mode: both; */<br>
+                            }<br>
+                            @keyframes cartanimation {<br>
+                            from{<br>
+                            transform: rotate(0);<br>
+                            <br>
+                            }<br>
+                            to{<br>
+                            transform: rotate(360deg);<br>
+                            }<br>
+                            <br>
+                            }
+                        </p>
+                        <div class="boxnv">
+                            <div class="outter-container1a">
+                                <div class="inner-container1a"></div>
+                            </div>
+                        </div>
+                        <p class="block-code">.loader{<br>
+                            width: 200px;<br>
+                            height: 200px;<br>
+                            display: flex;<br>
+                            justify-content: center;<br>
+                            align-items: center;<br>
+                            gap: 10px;<br>
+                            }<br>
+                            .dots{<br>
+                            width: 30px;<br>
+                            height: 30px;<br>
+                            background-color: rgb(221, 134, 134);<br>
+                            border-radius: 50%;<br>
+                            animation: dotsanimate 2s linear infinite;<br>
+                            }<br>
+                            .dots:nth-child(even){<br>
+                            animation-delay: 0.1s;<br>
+                            }<br>
+                            @keyframes dotsanimate {<br>
+                            from{<br>
+                            transform: translateY(-10px);<br>
+                            }<br>
+                            to{<br>
+                            transform: translateY(10px);<br>
+                            }<br>
+                            }</p>
+                        <div class="boxnv">
+                            <div class="loader">
+                                <div class="dots"></div>
+                                <div class="dots"></div>
+                                <div class="dots"></div>
+                                <div class="dots"></div>
+                            </div>
+                        </div>
+                    </section>
+                    <hr>
+                    <section></section>
+                    <hr>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

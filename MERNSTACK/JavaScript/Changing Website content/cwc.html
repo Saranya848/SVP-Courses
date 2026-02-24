@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="shortcut icon" href="assets/cssimg/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="jscss.css" />
+    <title>JavaScript</title>
+</head>
+<body>
+    <p>Here we adding to text.</p>
+   <p id="para">JavaScript is </p>
+   <button id="click">Submit</button>
+   <script>
+    document.getElementById("click").onclick = function(){
+document.getElementById("para").innerHTML = document.getElementById("para").innerHTML + "Scripting Language."
+    }
+   </script>
+   <p>Here we adding to text before content.</p>
+   <p id="para1">manipulate and validate data.</p>
+   <button id="click1">Submit</button>
+   <script>
+    document.getElementById("click1").onclick = function(){
+document.getElementById("para1").innerHTML = "It can calculate, " + document.getElementById("para1").innerHTML
+    }
+   </script>
+
+<p>Here we add(displays) content to website.</p>
+   <p id="para1a"></p>
+   <button id="click1a">Submit</button>
+   <script>
+    document.getElementById("click1a").onclick = function(){
+        document.getElementById("para1a").innerHTML = "Call a function when a button is clicked"
+    }
+   </script>
+
+</body>
+</html>
